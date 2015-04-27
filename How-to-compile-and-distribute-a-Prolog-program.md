@@ -1,9 +1,11 @@
-To compile a file you should use compile/1 predicate:
+To compile a file you should use `compile/1` predicate:
 
-`JIP:-compile(‘myprologfile.pl').`
+```logtalk
+JIP:-compile(â€˜myprologfile.pl').
+```
 
-The result is a compiled file called "myprologfile.jip".  
+The result is a compiled file called `myprologfile.jip`. To load a compiled file you should use `load/1` predicate:
 
-To load a compiled file you should use load/1 predicate
-
-`JIP:-load(‘myprologfile.jip').`
+```logtalk
+JIP:-load(â€˜myprologfile.jip').
+```
