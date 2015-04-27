@@ -1,6 +1,6 @@
 ```java
-    // New instance of Prolog engine
-    JIPEngine jip = new JIPEngine();
+// New instance of Prolog engine
+JIPEngine jip = new JIPEngine();
             
     JIPTerm query = null;
             
