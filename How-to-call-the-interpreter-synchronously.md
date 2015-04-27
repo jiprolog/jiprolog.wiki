@@ -1,4 +1,4 @@
-
+```java
     // New instance of Prolog engine
     JIPEngine jip = new JIPEngine();
             
@@ -8,7 +8,7 @@
     {            
         // parse query
         JIPTermParser parser = jip.getTermParser();
-        query = parser.parseTerm("write(‘hello world'), nl.");
+        query = parser.parseTerm("write(â€˜hello world'), nl.");
     }
     catch(JIPSyntaxErrorException ex)
     {
@@ -27,4 +27,4 @@
         solution = jipQuery.nextSolution();
         System.out.println(solution);
     }
-
+```
