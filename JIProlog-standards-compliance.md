@@ -5,7 +5,7 @@ Updated for version 4.0.13.2.
 
 ## Deviations from the standard
 
-JIProlog currently allows setting of user-defined Prolog flags and stream properties using the `set_prolog_flag/2` and `open/4` built-in predicates. This may change in future releases.
+JIProlog currently allows setting of user-defined stream properties using the `open/4` built-in predicate. This may change in future releases.
 
 The `get_code/1-2` built-in predicates may return the code zero. The ISO standard considers this a character representation error but several Prolog implementations behave as JIProlog.
 
