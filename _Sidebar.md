@@ -1,2 +1,2 @@
-* [How to](wiki/How-to)
-* [Predicates](wiki/Predicates)
+* [How to](How-to)
+* [Predicates](Predicates)
