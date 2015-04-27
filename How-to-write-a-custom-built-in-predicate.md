@@ -3,7 +3,9 @@
 public boolean unify(JIPCons params, Hashtable varsTbl)
 ```
 
-`public boolean hasMoreChoicePoints()`
+```java
+public boolean hasMoreChoicePoints()
+```
 
 The method unify must return true if the corresponding predicate succeeds (i.e. unifies) given the arguments in params. 
 
