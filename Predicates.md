@@ -1,6 +1,6 @@
 * [Basic predicates](wiki/Basic-predicates)
 * [Control constructs](wiki/Control-Constructs)
-* [Custom Built-in predicates](wiki/Custom-Built-in-Predicates)
+* [Custom built-in predicates](wiki/Custom-Built-in-Predicates)
 * [De facto standard predicates](wiki/De-facto-standard-predicates)
 * [Definite Clause Grammar predicates](wiki/Definite-Clause-Grammar-predicates)
 * [SO Prolog predicates](wiki/ISO-Prolog-Predicates)
