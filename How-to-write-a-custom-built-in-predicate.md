@@ -68,7 +68,7 @@ The following is an implementation of a custom predicate that generates random n
 Compile your class and put the .class file in myjar.jar archive, then load it by load_library/1
 
 ```logtalk
-JIP:-load_library(‘myjar.jar')
+JIP:-load_library('myjar.jar')
 yes
 ```
 
