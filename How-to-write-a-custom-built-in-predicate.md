@@ -1,5 +1,7 @@
 
-`public boolean unify(JIPCons params, Hashtable varsTbl)`
+```java
+public boolean unify(JIPCons params, Hashtable varsTbl)
+```
 
 `public boolean hasMoreChoicePoints()`
 
