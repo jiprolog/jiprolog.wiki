@@ -17,11 +17,13 @@ public abstract boolean addClause(JIPClause clause);
 public abstract boolean removeClause(JIPClause clause);
 
 /** Return an enumeration of clauses contained in the database
-public abstract Enumeration clauses();`
+public abstract Enumeration clauses();
+```
 
 In the class derived from `JIPClausesEnumeration` must implement the method:
 
-`/** Get next clause in the enumeration of clauses
+```java
+/** Get next clause in the enumeration of clauses
 public abstract JIPClause nextClause();
 ```
 
