@@ -1,0 +1,27 @@
+
+# Current ISO Prolog standard compliance  status
+
+Updated for version 4.0.13.2.
+
+## Deviations from the standard
+
+JIProlog currently allows setting of user-defined Prolog flags and stream properties using the `set_prolog_flag/2` and `open/4` built-in predicates. This may change in future releases.
+
+The `get_code/1-2` built-in predicates may return the code zero. The ISO standard considers this a character representation error but several Prolog implementations behave as JIProlog.
+
+## Non-supported built-in predicates
+
+* `set_stream_position/2`  
+
+* `char_conversion/2`  
+
+* `current_char_conversion/2`  
+
+
+## Non-supported built-in predicate options
+
+The `open/4` built-in predicate `reposition/1` is only supported with the value `false`.
+
+The `write_term/3` built-in predicate standard options are currently not supported. Use as alternative the `write/1-2`, `writeq/1-2`, and `write_canonical/1` built-in predicates.
+
+The `read_term/3` built-in predicate standard options are currently not supported with the exception of the `variables/1` option.
