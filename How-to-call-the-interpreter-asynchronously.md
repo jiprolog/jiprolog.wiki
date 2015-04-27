@@ -1,4 +1,4 @@
-```java`
+```java
 // New instance of Prolog engine
 JIPEngine jip = new JIPEngine();
         
@@ -24,7 +24,6 @@ jip.addEventListener(eventListener);
 // starts the interpreter and exits immediately
 int m_nQueryHandle = jip.openQuery(query);
 ```
-        
 
 The result of the query is notified to registered event listeners as showed below
 
