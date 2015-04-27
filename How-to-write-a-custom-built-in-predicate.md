@@ -11,6 +11,7 @@ The method hasMoreChoicePoints must return true if the corresponding predicate h
 
 The following is an implementation of a custom predicate that generates random numbers in the range &#0091;min, max&#0093;:
 
+```java
     import com.ugos.jiprolog.engine.*;
     import java.util.*;
     
@@ -58,11 +59,11 @@ The following is an implementation of a custom predicate that generates random n
             return true;
         }
     }
-
+```
 
 Compile your class and put the .class file in myjar.jar archive, then load it by load_library/1
 
-`JIP:-load_library(‘myjar.jar')
+`JIP:-load_library(â€˜myjar.jar')
 yes`
 
 Now call your custom predicate by typing:
