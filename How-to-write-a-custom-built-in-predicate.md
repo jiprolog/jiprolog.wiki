@@ -79,11 +79,13 @@ X = 8
 more (y/n):
 ```
 
-For a smart usage you can attach your custom predicate to a Prolog predicate by defining the following clause:
+For a smart usage you can attach your custom predicate to a Prolog predicate by defining the following clause (1):
 
-(1) `randomNumberGen(Min, Max, Rand):-
-       xcall("RandomNumberGen3", [Min, Max, Rand]).`
+```logtalk
+randomNumberGen(Min, Max, Rand):-
+       xcall("RandomNumberGen3", [Min, Max, Rand]).
+```
 
-Note that load_library/1 loads the library specified and consults the file init.pl if in the .jar file there is one. Thus, if the definition (1) is added into your init.pl, when the library is loaded the new class is automatically linked to the related Prolog predicate.
+Note that `load_library/1` loads the library specified and consults the file init.pl if in the .jar file there is one. Thus, if the definition (1) is added into your `init.pl`, when the library is loaded the new class is automatically linked to the related Prolog predicate.
 
 See the samples RandomNumberGen in samples supplied with the SDK 
