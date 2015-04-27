@@ -72,10 +72,12 @@ yes`
 
 Now call your custom predicate by typing:
 
-`JIP:-xcall("RandomNumberGen3", [1, 10, X]).
+```prolog
+JIP:-xcall("RandomNumberGen3", [1, 10, X]).
 yes
 X = 8
-more (y/n): `
+more (y/n):
+```
 
 For a smart usage you can attach your custom predicate to a Prolog predicate by defining the following clause:
 
