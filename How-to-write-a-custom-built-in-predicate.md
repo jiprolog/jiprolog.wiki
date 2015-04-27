@@ -67,12 +67,14 @@ The following is an implementation of a custom predicate that generates random n
 
 Compile your class and put the .class file in myjar.jar archive, then load it by load_library/1
 
-`JIP:-load_library(‘myjar.jar')
-yes`
+```logtalk
+JIP:-load_library(‘myjar.jar')
+yes
+```
 
 Now call your custom predicate by typing:
 
-```prolog
+```logtalk
 JIP:-xcall("RandomNumberGen3", [1, 10, X]).
 yes
 X = 8
