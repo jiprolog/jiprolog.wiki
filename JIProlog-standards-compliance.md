@@ -1,6 +1,3 @@
-
-# Current ISO Prolog standard compliance  status
-
 Updated for version 4.0.13.2.
 
 ## Deviations from the standard
