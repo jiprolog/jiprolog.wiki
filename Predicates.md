@@ -3,7 +3,7 @@
 * [Custom built-in predicates](Custom-built-in-predicates)
 * [De facto standard predicates](De-facto-standard-predicates)
 * [Definite Clause Grammar predicates](Definite-Clause-Grammar-predicates)
-* [SO Prolog predicates](ISO-Prolog-predicates)
+* [ISO Prolog predicates](ISO-Prolog-predicates)
 * [Java Reflection predicates](Java-Reflection-predicates)
 * [Operating-sytem access predicates](Operating-sytem-access-predicates)
 * [XML predicates](XML-predicates)
