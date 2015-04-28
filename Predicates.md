@@ -1,13 +1,13 @@
 * [Control constructs](Control-constructs)
 
 * [ISO Prolog predicates](ISO-Prolog-predicates)
-* [Basic predicates](Basic-predicates)
 
 * [Dynamic database predicates](Dynamic-database-predicates)
 * [List handling predicates](List-handling-predicates)
 * [File compiling and loading predicates](File-compiling-and-loading-predicates)
 * [Term testing predicates](Term-testing-predicates)
 * [Term comparison predicates](Term-comparison-predicates)
+* [Term unification predicates](Term-unification-predicates)
 
 * [De facto standard predicates](De-facto-standard-predicates)
 * [Definite Clause Grammar predicates](Definite-Clause-Grammar-predicates)

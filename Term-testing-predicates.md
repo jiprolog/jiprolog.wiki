@@ -42,23 +42,30 @@ X \#  Y :-
      \+ X  Y.
 
 
+##acyclic_term/1
+
+acyclic_term(Term)
+
+True if `Term` is an acyclic term.
+
+
 ##atom/1
 
-_atom(Atom)_
+atom(Atom)
 
-Succeeds if Atom is currently instantiated to an atom.
+Succeeds if `Atom` is an atom.
 
 ##atomic/1
 
-_atomic(Term)_
+atomic(Term)
 
-Succeeds if Term is currently instantiated to an integer, float, atom or string. It will fail if term is an unbounded variable or a compound term.
+Succeeds if `Term` is currently instantiated to an integer, float, atom, or string. It will fail if `Term` is an unbounded variable or a compound term.
 
 ##callable/1
 
 _callable(Term)_
 
-Succeeds if Term is an atom or a functor.
+Succeeds if `Term` is an atom or a compound term.
 
 ##char/1
 
@@ -66,66 +73,66 @@ _char(Term)_
 
 Succeeds if Term is a character i.e. is an integer in the range [0, 255]
 
-##chars/1  
+##chars/1
 
 char(Term)
 
 Succeeds if Term is a list of character i.e. is a list composed by integers in the range [0, 255].
 Ex. [65,66,67,68] that is equivalent to “ABCD”.
 
-##compound/1  
+##compound/1
 
 compound(Term)
 
 Succeeds if Term is currently instantiated to a compound term. It will fail if Term is an atom, integer, float, string or an unbounded variable.
 
-##float/1  
+##float/1
 
 float(Term)
 
-Succeeds if Term is currently instantiated to a float number
+Succeeds if `Term` is instantiated to a float number.
 
-##functor/1  
+##functor/1
 
 functor(Term)
 
-Succeeds if Term is currently instantiated to a functor
+Succeeds if `Term` is instantiated to a functor.
 
 ##ground/1  
 
 ground(Term)
 
-Succeeds if Term has no uninstantiated variables. 
+Succeeds if `Term` has no uninstantiated variables. 
 
 integer/1  
 
 ##integer(Term)
 
-Succeeds if Term is currently instantiated to an integer number.
+Succeeds if `Term` is an integer number.
 
 ##nil/1  
 
 nil(Term)
 
-Succeeds if Term is instantiated to [].
+Succeeds if `Term` is instantiated to [].
 
 ##nonvar/1  
  
 nonvar(Term)
 
-Succeeds if Term is instantiated to a non variable term.
+Succeeds if `Term` is instantiated to a non variable term.
 
 ##number/1  
 
 number(Term)
 
-Succeeds if Term is instantiated to a float or an integer number.
+Succeeds if `Term` is instantiated to a float or an integer number.
 
 ##simple/1  
 
 simple(Term)
 
-Succeeds if Term is an atom, a number or a variable.
+Succeeds if `Term` is an atom, a number or a variable.
 
 ##var/1  
 

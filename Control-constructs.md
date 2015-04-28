@@ -1,13 +1,5 @@
 
-`true/0`
-
-`true` is true.
-
-`fail/0`
-
-`fail` is false.
-
-`call/1`
+##call/1
 
 `call(G)` is true if and only if `G` represents a goal which is true.
 
@@ -17,7 +9,15 @@ Cuts in the argument `G` of call are local to `G`.
 
 `call/1` may raise an instantiation_error, or a type_error when its argument cannot be converted to a goal.
 
-`!/0, cut`
+##true/0
+
+`true` is true.
+
+##fail/0
+
+`fail` is false.
+
+##!/0
 
 `!` is true. All choice points between the cut and the parent goal are removed. The effect is commit to use of both the current clause and the substitutions found at the point of the cut.
 
@@ -36,11 +36,11 @@ p1.   Fails
 p2.   Succeeds.
 ```
 
-`Conjunction (',')/2`
+##(',')/2
 
 `','(First, Second)` is true if and only if `First` is true and `Second` is true.
 
-`Disjunction (;)/2`
+##(;)/2
 
 `';'(Either, Or)` is true iff and either `Either` or `Or` is true.
 
@@ -53,7 +53,7 @@ The semantics is the same as `If,!, Then`.
 
 `';'('->'(If, Then), Else)` is true iff and only if (1) `If` is true and `Then` is true for the first solution of `If` or (2) `If` is false and `Else` is true.
 
-`catch/3 and throw/1`
+##catch/3 and throw/1
 
 The control constructs `catch/3` and `throw/1` enable recovery from exceptions.
 A goal `catch(Goal, Catcher, Handler)` is true if `call(Goal)` is true, or
