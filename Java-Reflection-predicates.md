@@ -1,93 +1,88 @@
 
 `create_object(ConstructorProto, Params, Handle)`
 
-Creates the object specified in ConstructorProto calling the constructor whose prototype matches with the given one with the parameters specified in Params. If creation succeeds Handle is unified with a reference to the created object.
+Creates the object specified in `ConstructorProto` calling the constructor whose prototype matches with the given one with the parameters specified in `Params`. If creation succeeds Handle is unified with a reference to the created object.
 
-ConstructorProto can be a functor or an Atom. In the former case the functor name specifies the class name while the parameters specify the class of the constroctor parameters. In the latter case default constructor is used and Params must be &#0091;&#0093;.
+`ConstructorProto` can be a functor or an atom. In the former case the functor name specifies the class name while the parameters specify the class of the constructor parameters. In the latter case default constructor is used and Params must be `[]`. For example:
 
-Es.:
-
-`JIP:-load_library(‘jipxreflect.jar') % this is not needed with JIPrologIDE and JIPConsole{br}
+```logtalk
+% this is not needed with JIPrologIDE and JIPConsole
+JIP:-load_library('jipxreflect.jar').
 Yes
 
-JIP:-create_object(‘java.lang.String'(‘java.lang.String'), &#0091;‘Hello World'&#0093;, Handle).{br} 
-Yes{br}
+JIP:-create_object('java.lang.String'('java.lang.String'), 'Hello World', Handle).
+Yes
 Handle = #12345
 
-JIP:-create_object(‘java.lang.StringBuffer', &#0091;&#0093;, Handle).{br} 
-Yes{br}
+JIP:-create_object('java.lang.StringBuffer', [], Handle). 
+Yes
 Handle = #67890`
-
-<span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span>
+```
 
 **invoke/4**
 
 `invoke(Handle, MethodProto, Params, RetVal)`
 
-Invokes the method specified in MethodProto on the object or class referenced by Handle passing the parameters specified in Params. If the invocation succeeds RetVal is unified with the value returned by the method.
-Handle can be a reference to an object obtained by create_object/3 or can be a class name. The former case causes a call to an object method. The latter case causes a call to class method (static).
-MethodProto can be a functor or an Atom. In the former case the functor name specifies the method name while the parameters specify the class of the method parameters. In the latter case method is assumed having no parameters and Params must be &#0091;&#0093;.
+Invokes the method specified in `MethodProto` on the object or class referenced by `Handle` passing the parameters specified in `Params`. If the invocation succeeds RetVal is unified with the value returned by the method. `Handle` can be a reference to an object obtained by `create_object/3` or can be a class name. The former case causes a call to an object method. The latter case causes a call to class method (static).
+`MethodProto` can be a functor or an atom. In the former case the functor name specifies the method name while the parameters specify the class of the method parameters. In the latter case method is assumed having no parameters and `Params` must be `[]`.
 Es.
 
-`JIP:-invoke(‘#12345', substring(int, int), &#0091;0, 5&#0093;, RetVal).{br}
-Yes{br}
+```logtalk
+JIP:-invoke('#12345', substring(int, int), [0, 5], RetVal).
+Yes
 RetVal = Hello
 
-JIP:-invoke(‘java.lang.String', valueOf(int), &#0091;5&#0093, RetVal).{br}
-Yes{br}
-RetVal = 5`
-
-<span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span>
+JIP:-invoke('java.lang.String', valueOf(int), &#0091;5&#0093, RetVal).
+Yes
+RetVal = 5
+```
 
 **get/3**
 
-`get(Handle, FieldName, Val)`
+`get(Handle, FieldName, Value)`
 
-Gets the value of a field related to the object or class referenced by Handle.
-Handle can be a reference to an object obtained by create_object/3 or can be a class name (static)
+Gets the value of a field related to the object or class referenced by `Handle`.
+`Handle` can be a reference to an object obtained by `create_object/3` or can be a class name (static)
 
 Es.:
 
-`JIP:-get(‘#12345', myName, Val).{br}
-Yes{br}
-Val = Ugo
+```logtalk
+JIP:-get('#12345', myName, Value).
+Yes
+Value = Ugo
 
-JIP:-get(‘java.io.File', separator, Val).{br}
-Yes{br}
-Val = \`
-
-<span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span>
+JIP:-get('java.io.File', separator, Value).
+Yes
+Value = \`
+```
 
 **get_class/2**
 
 `get_class(Handle, ClassName)`
 
-Retrieves the class of the object specified in Handle
+Retrieves the class of the object specified in `Handle`.
 
 Es.:
 
-`JIP:-get_class(‘#12345', ClassName).{br}
-Yes{br}
+```logtalk
+JIP:-get_class('#12345', ClassName).
+Yes
 ClassName = java.lang.String
-`
-
-<span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span>_
+```
 
 **get_constructors/2**
 
 `get_constructors(Handle, MethodList)`
 
-Retrieves the constructors of an object or class.
-Handle can be a reference to an object obtained by create_object/3 or can be a class name.
+Retrieves the constructors of an object or class. `Handle` can be a reference to an object obtained by `create_object/3` or can be a class name.
 
 Es.:
 
-`JIP:-get_constructors('java.lang.Integer', X).{br}
-Yes{br}
-X = &#0091;java.lang.Integer(java.lang.String), java.lang.Integer(int)&#0093;
-`
-
-<span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span>
+```logtalk
+JIP:-get_constructors('java.lang.Integer', X).
+Yes
+X = [java.lang.Integer(java.lang.String), java.lang.Integer(int)]
+```
 
 **get_methods/2**
 
@@ -96,52 +91,50 @@ X = &#0091;java.lang.Integer(java.lang.String), java.lang.Integer(int)&#0093;
 Retrieves the methods of an object or class.
 Handle can be a reference to an object obtained by create_object/3 or can be a class name.
 
-`Es.:
+Es.:
 
-JIP:-get_methods('java.lang.Object', MethodList).{br}
-Yes{br}
-MethodList = &#0091;hashCode, getClass, wait(long, int), wait, wait(long), equals(java.lang.Object), toString, notify, notifyAll&#0093;
-`
-
-<span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span>
+```logtalk
+JIP:-get_methods('java.lang.Object', MethodList).
+Yes
+MethodList = [hashCode, getClass, wait(long, int), wait, wait(long), equals(java.lang.Object), toString, notify, notifyAll]
+```
 
 **get_fields/2**
 
 `get_fields(Handle, FieldList)`
 
 Retrieves the fields of an object or class.
-Handle can be a reference to an object obtained by create_object/3 or can be a class name.
+Handle can be a reference to an object obtained by `create_object/3` or can be a class name.
 
 Es.:
 
-`JIP:-get_fields('java.lang.String',X).{br}
-Yes{br}
+```logtalk
+JIP:-get_fields('java.lang.String',X).
+Yes
 X = &#0091;CASE_INSENSITIVE_ORDER&#0093;
-`
-
-<span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span>
+```
 
 **set/3**
 
 `set(Handle, FieldName, Val)`
 
-Sets the value of a field related to the object or class referenced by Handle.
-Handle can be a reference to an object obtained by create_object/3 or can be a class name (static)
+Sets the value of a field related to the object or class referenced by `Handle`.
+`Handle` can be a reference to an object obtained by `create_object/3` or can be a class name (static)
 
 Es.:
 
-`JIP:-set(‘#12345', myName, ugo).
+```logtalk
+JIP:-set('#12345', myName, ugo).
 Yes
-`
-
-<span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span><span style="text-decoration:underline">_</span>
+```
 
 **release_object/1**
 
 `release_object(Handle)`
 
-Releases the object referenced by Handle. Java Garbage Collector will free the related memory.
+Releases the object referenced by `Handle`. The Java Garbage Collector will free the related memory.
 
-`JIP:-release_object(‘#12345').{br}
+```logtalk
+JIP:-release_object('#12345').
 Yes
-`
+```

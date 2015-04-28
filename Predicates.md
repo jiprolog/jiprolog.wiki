@@ -5,5 +5,6 @@
 * [Definite Clause Grammar predicates](Definite-Clause-Grammar-predicates)
 * [ISO Prolog predicates](ISO-Prolog-predicates)
 * [Java Reflection predicates](Java-Reflection-predicates)
-* [Operating-sytem access predicates](Operating-sytem-access-predicates)
+* [Operating-system access predicates](Operating-system-access-predicates)
 * [XML predicates](XML-predicates)
+* 
