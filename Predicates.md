@@ -9,6 +9,11 @@
 * [Term comparison predicates](Term-comparison-predicates)
 * [Term unification predicates](Term-unification-predicates)
 
+* [Byte input and output predicates](Byte-input-and-output-predicates)
+* [Character input and output predicates](Character-input-and-output-predicates)
+* [Term input and output predicates](Term-input-and-output-predicates)
+* [Stream handling predicates](Stream-handling-predicates)
+
 * [De facto standard predicates](De-facto-standard-predicates)
 * [Definite Clause Grammar predicates](Definite-Clause-Grammar-predicates)
 * [Java Reflection predicates](Java-Reflection-predicates)
