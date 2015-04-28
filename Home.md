@@ -1,6 +1,6 @@
 Welcome to the JIProlog development wiki!
 
-JIProlog offers a high degree of [compliance](JIProlog-standards-compliance) with official and de facto Prolog standards. It also supports built-in predicates and other features common to  major Prolog systems.
+JIProlog offers a high degree of [compliance](Standards-compliance) with official and de facto Prolog standards. It also supports built-in predicates and other features common to  major Prolog systems.
 
 The home of JIProlog is:
 [http://www.jiprolog.com](http://www.jiprolog.com)
@@ -19,5 +19,5 @@ The source code is available on GitHub:
 ### JIProlog Development
 
 * [JIProlog Development Environment](JIProlog Development Environment)  
-* <JIProlog stand-alone Interpreter>  
+* JIProlog stand-alone Interpreter  
 * [JIProlog SDK](JIProlog SDK)  
