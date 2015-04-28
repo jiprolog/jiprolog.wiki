@@ -18,6 +18,6 @@ The source code is available on GitHub:
 
 ### JIProlog Development
 
-* [JIProlog Development Environment](JIProlog Development Environment)  
+* JIProlog Development Environment  
 * JIProlog stand-alone Interpreter  
-* [JIProlog SDK](JIProlog SDK)  
+* JIProlog SDK
