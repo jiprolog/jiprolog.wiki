@@ -1,10 +1,20 @@
-* [Basic predicates](Basic-predicates)
 * [Control constructs](Control-constructs)
-* [Custom built-in predicates](Custom-built-in-predicates)
+
+* [ISO Prolog predicates](ISO-Prolog-predicates)
+* [Basic predicates](Basic-predicates)
+
+* [Dynamic database predicates](Dynamic-database-predicates)
+* [List handling predicates](List-handling-predicates)
+* [File compiling and loading predicates](File-compiling-and-loading-predicates)
+* [Term testing predicates](Term-testing-predicates)
+* [Term comparison predicates](Term-comparison-predicates)
+
 * [De facto standard predicates](De-facto-standard-predicates)
 * [Definite Clause Grammar predicates](Definite-Clause-Grammar-predicates)
-* [ISO Prolog predicates](ISO-Prolog-predicates)
 * [Java Reflection predicates](Java-Reflection-predicates)
 * [Operating-system access predicates](Operating-system-access-predicates)
 * [XML predicates](XML-predicates)
-* 
+
+* [Legacy predicates](Legacy-predicates)
+
+* [Custom built-in predicates](Custom-built-in-predicates)
