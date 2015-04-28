@@ -5,7 +5,7 @@ Properties of procedures:
 
 format and syntax of read-terms
 
-`op/3, char_conversion/2`
+`op/3`
 
 A goal to be executed after the Prolog file has been prepared for execution:
 
@@ -33,12 +33,6 @@ PI is a predicate indicator, predicate indicator sequence, or predicate indicato
 
 The arguments Priority, OpSpecifier, and Operator are as the corresponding arguments of the built-in predicate op/3. The effect on the operator table is to be the same.
 
-`:- char_conversion(InChar,OutChar).`
-
-The arguments InChar and OutChar are as for the builtin predicate char_conversion/2, the effect on the character conversion table is the same.
-
-A live example using this directive.
-
 `:- initialization(Goal).`
 
 The goal Goal is to be executed immediately after the Prolog text has been prepared for execution. If there are several such directives the order in which the goals is executed is implementation defined.
@@ -47,10 +41,10 @@ The goal Goal is to be executed immediately after the Prolog text has been prepa
 
 The Prolog text identified by PrologText is to be textually included at this point of the current Prolog text.
 
-`:- ensure_loaded(PrologFile)`
+`:- ensure_loaded(PrologFile).`
 
 The Prolog text identified by PrologText must be prepared for execution (exactly once) with the current Prolog text. This directive is idempotent.
 
-`:- set_prolog_flag(Flag, Value)`
+`:- set_prolog_flag(Flag, Value).`
 
-The Prolog flag Flag shall have is value set to Value.
+The Prolog flag `Flag` shall have is value set to `Value`.
