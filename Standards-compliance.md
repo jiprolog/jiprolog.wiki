@@ -8,6 +8,7 @@ The `get_code/1-2` built-in predicates may return the code zero. The ISO standar
 
 ## Non-supported directives
 
+* `char_conversion/2`
 * `discontiguous/1`
 
 ## Non-supported built-in predicates
