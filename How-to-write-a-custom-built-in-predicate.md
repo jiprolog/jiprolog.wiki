@@ -1,3 +1,4 @@
+To define a custom built-in predicate, write a new Java class with the following two methods:
 
 ```java
 public boolean unify(JIPCons params, Hashtable varsTbl)
@@ -7,7 +8,7 @@ public boolean unify(JIPCons params, Hashtable varsTbl)
 public boolean hasMoreChoicePoints()
 ```
 
-The method `unify` must return true if the corresponding predicate succeeds (i.e. unifies) given the arguments in `params`. The parameter `varsTbl` on exit  will contain all variables instantiated during unification.
+The method `unify` must return true if the corresponding predicate succeeds (i.e. unifies) given the arguments in `params`. The parameter `varsTbl` on exit will contain all variables instantiated during unification.
 
 The method `hasMoreChoicePoints` must return true if the corresponding predicate has more choice-points on backtracking. 
 
@@ -86,6 +87,6 @@ randomNumberGen(Min, Max, Rand) :-
     xcall("RandomNumberGen3", [Min, Max, Rand]).
 ```
 
-Note that `load_library/1` loads the library specified and consults the file init.pl if in the .jar file there is one. Thus, if the definition (1) is added into your `init.pl`, when the library is loaded the new class is automatically linked to the related Prolog predicate.
+Note that `load_library/1` loads the library specified and consults the file `init.pl` if in the `.jar` file there is one. Thus, if the definition (1) is added into your `init.pl`, when the library is loaded the new class is automatically linked to the related Prolog predicate.
 
 See the samples `RandomNumberGen` in samples supplied with the SDK.
