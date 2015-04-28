@@ -19,7 +19,7 @@ Another unit of Prolog file to be prepared for execution:
 
 PI is a predicate indicator, predicate indicator sequence, or predicate indicator list. Each procedure identified by PI is dynamic. 
 
-The predicates abolish/1, clause/2, asserta/1, assertz/1 and retract/1 may be applied to these predicates without raising a permission_error.
+The predicates `abolish/1`, `clause/2`, `asserta/1`, `assertz/1`, `retract/1`, and `retractall/1` may be applied to these predicates without raising a `permission_error/3` error.
 
 `:- multifile(PI).`
 

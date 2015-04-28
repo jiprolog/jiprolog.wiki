@@ -6,13 +6,15 @@ JIProlog currently allows setting of user-defined stream properties using the `o
 
 The `get_code/1-2` built-in predicates may return the code zero. The ISO standard considers this a character representation error but several Prolog implementations behave as JIProlog.
 
+## Non-supported directives
+
+* `discontiguous/1`
+
 ## Non-supported built-in predicates
 
-* `set_stream_position/2`  
-
-* `char_conversion/2`  
-
-* `current_char_conversion/2`  
+* `set_stream_position/2`
+* `char_conversion/2`
+* `current_char_conversion/2`
 
 
 ## Non-supported built-in predicate options
