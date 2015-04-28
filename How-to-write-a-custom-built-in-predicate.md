@@ -7,13 +7,11 @@ public boolean unify(JIPCons params, Hashtable varsTbl)
 public boolean hasMoreChoicePoints()
 ```
 
-The method `unify` must return true if the corresponding predicate succeeds (i.e. unifies) given the arguments in params. 
-
-The parameter `varsTbl` on exit  will contain all variables instantiated during unification
+The method `unify` must return true if the corresponding predicate succeeds (i.e. unifies) given the arguments in `params`. The parameter `varsTbl` on exit  will contain all variables instantiated during unification.
 
 The method `hasMoreChoicePoints` must return true if the corresponding predicate has more choice-points on backtracking. 
 
-The following is an implementation of a custom predicate that generates random numbers in the range &#0091;min, max&#0093;:
+The following is an implementation of a custom predicate that generates random numbers in the range [min, max]:
 
 ```java
 import com.ugos.jiprolog.engine.*;
@@ -84,10 +82,10 @@ more (y/n):
 For a smart usage you can attach your custom predicate to a Prolog predicate by defining the following clause (1):
 
 ```logtalk
-randomNumberGen(Min, Max, Rand):-
-       xcall("RandomNumberGen3", [Min, Max, Rand]).
+randomNumberGen(Min, Max, Rand) :-
+    xcall("RandomNumberGen3", [Min, Max, Rand]).
 ```
 
 Note that `load_library/1` loads the library specified and consults the file init.pl if in the .jar file there is one. Thus, if the definition (1) is added into your `init.pl`, when the library is loaded the new class is automatically linked to the related Prolog predicate.
 
-See the samples RandomNumberGen in samples supplied with the SDK 
+See the samples `RandomNumberGen` in samples supplied with the SDK.

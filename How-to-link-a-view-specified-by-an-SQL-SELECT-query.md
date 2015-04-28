@@ -4,7 +4,7 @@ To link such view to the predicate `myPred/2` type:
 JIP:-load_library(‘jipxdb.jar'). % this is not needed with JIPrologIDE and JIPConsole
 yes
 
-JIP:-extern(myPred/2, " com.ugos.JIProlog.extensions.database.JDBCClausesDatabase", 
+JIP:-extern(myPred/2, "com.ugos.JIProlog.extensions.database.JDBCClausesDatabase", 
 "sun.jdbc.odbc.JdbcOdbcDriver,jdbc:odbc:myDSN,sql:SELECT FIELD1, FIELD2 FROM myTable").
 ```
 

@@ -25,7 +25,7 @@ jip.addEventListener(eventListener);
 int m_nQueryHandle = jip.openQuery(query);
 ```
 
-The result of the query is notified to registered event listeners as showed below
+The result of the query is notified to registered event listeners as showed below:
 
 ```java
 // open event occurred
@@ -90,4 +90,3 @@ public void errorNotified(JIPErrorEvent e)
     jip.closeQuery(m_nQueryHandle);   
 }
 ```
-`
