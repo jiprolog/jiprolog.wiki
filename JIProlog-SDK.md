@@ -1,0 +1,1 @@
+JIProlog SDK supplies the JIProlog runtime for all supported platforms, the extension packages, the documentation needed to use JIProlog API, several useful samples in Prolog and Java and the source code of the extension packages.

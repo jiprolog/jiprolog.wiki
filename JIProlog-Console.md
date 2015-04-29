@@ -1,7 +1,7 @@
 
 JIProlog Console can be run as a Java application on any Java 1.5 platform such as Windows, Unix/Linux, MacOS, Android or can be run in a html page as an applet. 
 
-The following pictures shows a snapshoot on windows:
+The following pictures shows a snapshot on windows:
 
  
 ![](../Attachments/JIProlog Console/jipconsole.png)
