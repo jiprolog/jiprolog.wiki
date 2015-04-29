@@ -1,8 +1,6 @@
 * [Control constructs](Control-constructs)
 * [Logic and control predicates](Logic-and-control-predicates)
 
-* [ISO Prolog predicates](ISO-Prolog-predicates)
-
 * [Dynamic database predicates](Dynamic-database-predicates)
 * [List handling predicates](List-handling-predicates)
 * [File compiling and loading predicates](File-compiling-and-loading-predicates)
@@ -11,6 +9,8 @@
 * [Term comparison predicates](Term-comparison-predicates)
 * [Term unification predicates](Term-unification-predicates)
 * [Term creation and decomposition predicates](Term-creation-and-decomposition-predicates)
+
+* [Atomic term processing predicates](Atomic-term-processing-predicates)
 
 * [Arithmetic comparison predicates](Arithmetic-comparison-predicates)
 * [Arithmetic evaluation predicates](Arithmetic-evaluation-predicates)

@@ -1,21 +1,21 @@
-##\+/1
+##\\+/1  [ISO]
 
-\+ Goal
+\\+ Goal
 
 Logical Not. Fails if goal succeeds.
 
 
-##false/0  
+##false/0  [ISO]
 
 Always fails. Can be used to force backtracking in a query.
 
 
-##once/1
+##once/1  [ISO]
 
 once(Goal)
 
 
-##repeat/0  
+##repeat/0  [ISO]
 
 repeat
 

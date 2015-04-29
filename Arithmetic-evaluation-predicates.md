@@ -1,4 +1,4 @@
-##is/2  
+##is/2  [ISO]
 
 Result is Exp2
 

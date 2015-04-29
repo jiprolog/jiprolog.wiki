@@ -138,7 +138,7 @@ functor(Term throws representation_error if Arity exceeds max_arity.
 
 arg(N,Term, Arg) is true if and only if the Nth argument of Term is Arg
 
-Template: arg(+integer, +compound_term, ?term)
+Templates and modes: arg(+integer, +compound_term, ?term)
 
 Note that arg(N, Term, Arg) throws a domain_error if N is less than zero.
 
@@ -148,7 +148,7 @@ Term =.. List is true if and only if
 
 Term is an atomic term and List is the list whose only element is Term, or
 Term is a compound term and List is the list whose head is the functor name of Term and whose tail is the list of the arguments of Term.
-Templates:
+Templates and modes:
 
 `'=..'(+nonvar, ?list)
 '=..'(-nonvar, +list)`
@@ -157,7 +157,7 @@ Templates:
 
 copy_term(X,Y) is true if and only if Y unifies with a term T which is a renamed copy of X.
 
-Template: copy_term(?term, ?term).
+Templates and modes: copy_term(?term, ?term).
 
 ## Arithmetic Evaluation
 
@@ -165,7 +165,7 @@ Template: copy_term(?term, ?term).
 
 is true if and only if the value of evaluating Expression as an expression is Result
 
-Template: is(?term, @evaluable)
+Templates and modes: is(?term, @evaluable)
 
 If Expression is a variable is/2 throws an instantiation_error
 
@@ -183,7 +183,7 @@ If Expression is a variable is/2 throws an instantiation_error
 
 '>='/2	 Arithmetic greater than or equal to**
 
-Templates:
+Templates and modes:
 
 '=:='(@evaluable, @evaluable)  
 
@@ -210,7 +210,7 @@ clause(Head, Body) is true if and only if
 
 The predicate of Head is public (the standard does not specify how a predicate is declared public but dynamic predicates are public, and
 There is a clause in the database which corresponds to a term H:- B which unifies with Head :- Body.
-Template: clause(+head, ?callable_term)
+Templates and modes: clause(+head, ?callable_term)
 
 Errors:
 
@@ -223,7 +223,7 @@ current_predicate/1
 current_predicate(PI) is true if and only if PI is a predicate indicator for one of the user-defined procedures in the database.
 By backtracking current_predicate(X/Y) finds all the user defined predicates in the current database.
 
-Template: current_predicate(?predicate_indicator)
+Templates and modes: current_predicate(?predicate_indicator)
 Errors: If PI is neither a variable nor a predicate indicator throws type_error(predicate_indicator, PI).
 
 ## Clause Creation and Destruction
@@ -238,7 +238,7 @@ It has for side effect the addition of the clause H :-B to the database before a
 
 Either Clause unifies with H :-B, or
 Clause unifies with H and B with true.
-Template: asserta(@clause)
+Templates and modes: asserta(@clause)
 
 Errors:
 
@@ -255,7 +255,7 @@ It has for side effect the addition of the clause H :-B to the database after al
 
 Either Clause unifies with H :-B, or
 Clause unifies with H and B with true.
-Template: assertz(@clause)
+Templates and modes: assertz(@clause)
 
 Errors:
 
@@ -271,7 +271,7 @@ retract(Clause) is true if the database contains at least one dynamic procedure 
 Either Clause unifies with Head :-Body, or
 Clause unifies with Head and Body unifies with true.
 As a side effect the clause is removed from the database. A Predicate all of whose clauses have been removed from the database by a sequence or retracts is still found by current_predicate
-Template: retract(+clause)
+Templates and modes: retract(+clause)
 
 Errors:
 
@@ -283,7 +283,7 @@ The predicate indicator Pred of Head is that of a static (ie. not dynamic) proce
 
 abolish(Pred) is true. It has for side effect the removal of all clauses of the predicate indicated by Pred. After abolish/1 the predicate is not found by current_predicate.
 
-Template: abolish(@predicate_indicator)
+Templates and modes: abolish(@predicate_indicator)
 
 Errors:
 
@@ -310,7 +310,7 @@ These predicates are convenient for collecting solutions to a given goal. It sho
 findall(Template, Goal, Instances) is true if and only if Instances unifies with the list of values to which a variable X not occurring in Template or Goal would be instantiated by successive re-executions of 
 call(Goal), X = Template
 after systematic replacement of all variables in X by new variables.
-Template: findall(?term, +callable_term, ?list)
+Templates and modes: findall(?term, +callable_term, ?list)
 
 If the first argument appears in the last argument it can be instantiated by findall.
 
@@ -328,7 +328,7 @@ Instances is neither a partial list nor a list - type_error(list, Instances)
 bagof(Template, Goal, Instances) is true if Instances is a non-empty list of all terms such that each unifies with Template for a fixed instance W of the variables of Goal that are free with respect to Template. The ordering of the elements of Instances is the order in which the solutions are found.
 On backtracking bagof is resatisfiable with a different instance of W
 
-Template: bagof(?term, +callable_term, ?list)
+Templates and modes: bagof(?term, +callable_term, ?list)
 
 If the first argument appears in the last argument it can be instantiated by bagof.
 
@@ -343,7 +343,7 @@ Instances is neither a partial list nor a list - type_error(list, Instances)
 setof(Template, Goal, Instances) is true if Instances is a sorted non-empty list of all terms such that each unifies with Template for a fixed instance W of the variables of Goal that are free with respect to Template.
 On backtracking setof is resatisfiable with a different instance of W
 
-Template: setof(?term, +callable_term, ?list)
+Templates and modes: setof(?term, +callable_term, ?list)
 
 If the first argument appears in the last argument it can be instantiated by setof.
 
@@ -365,7 +365,7 @@ These predicates link an external source/sink with a Prolog stream. Note that th
 
 current_input(Stream) is true if the stream term Stream identifies the current input stream.
 
-Template: current_input(?stream).
+Templates and modes: current_input(?stream).
 
 Errors.
 
@@ -375,7 +375,7 @@ Stream is neither a variable nor a stream - domain_error(stream, Stream)
 
 current_output(Stream) is true if the stream term Stream identifies the current output stream.
 
-Template: current_output(?stream).
+Templates and modes: current_output(?stream).
 
 Errors.
 
@@ -419,7 +419,7 @@ Stream_or_Alias is an input stream - permission_error(output, stream, Stream_or_
 open(Source_Sink, Mode, Stream, Options) is true, and has for side effect the opening of Source/sink Source_Sink in mode Mode, the term Stream is a implementation dependent term serving to identify the stream associated to the source/sink by the invocation of open. Options is a list of open options with which the stream is opened.
 open/3 is like open/4 except that no open options are supplied.
 
-Template: open(@source_sink, @io_mode, -stream, @stream_options)
+Templates and modes: open(@source_sink, @io_mode, -stream, @stream_options)
 
 Errors
 
@@ -455,7 +455,7 @@ close(S_or_a, Options) is true, with side effect that it closes the stream assoc
 
 close(S_or_a) is like close/2 except that no close options are supplied.
 
-Template: close(@stream_or_alias, @close_options)
+Templates and modes: close(@stream_or_alias, @close_options)
 
 Errors
 
@@ -492,7 +492,7 @@ The predicates at_end_of_stream/0 and at_end_of_stream/1 are defined as if as fo
     (E = at; E = past)
 
 
-Templates:
+Templates and modes:
 stream_property(?stream,?property)
 at_end_of_stream
 at_end_of_stream(@stream_or_alias)
@@ -514,7 +514,7 @@ S_or_a is not associated with an open stream - existence_error(stream, S_or_a)
 
 set_stream_position(S_or_a, Position) is true, with the side effect of setting the stream_position to Position. Normally, Position will have been obtained via the position/1 property of the stream.
 
-Template: set_stream_position(@stream_or_alias, @stream_position)
+Templates and modes: set_stream_position(@stream_or_alias, @stream_position)
 
 Errors
 
@@ -539,7 +539,7 @@ These predicates allow a single character or code to be input from or output to 
 
 get_char(S_or_a,Char) is true if and only if Char unifies with the next character to be input from the target stream identified by S_or_a, the character is input. 
 
-Templates:
+Templates and modes:
 
 `get_char(?in_character)
 get_char(@stream_or_alias, ?in_character)
@@ -575,7 +575,7 @@ peek_char(S_or_a,Char) is true if and only if Char unifies with the next charact
  
 peek_char(Char) applies to the current input stream.
 
-Templates:
+Templates and modes:
 
 `peek_char(?in_character)
 peek_char(@stream_or_alias, ?in_character)
@@ -615,19 +615,19 @@ These builtin predicates enable a single byte to be input from or output to a bi
 
 get_byte(S_or_a,Byte) is true if and only if Byte unifies with the next byte to be input from the target stream identified by S_or_a, the byte is input. get_byte(Byte) applies to the current input stream.
 
-Template: get_byte(@stream_or_alias, ?in_byte)
+Templates and modes: get_byte(@stream_or_alias, ?in_byte)
 
 **peek_byte/2, peek_byte/1**
 
 peek_byte(S_or_a,Byte) is true if and only if Byte unifies with the next byte to be input from the target stream identified by S_or_a, the byte is not input. peek_byte(Byte) applies to the current input stream.
 
-Template: peek_byte(@stream_or_alias, ?in_byte)
+Templates and modes: peek_byte(@stream_or_alias, ?in_byte)
 
 **put_byte/2, put_byte/1**
 
 put_byte(S_or_a, Byte) is true, with the side effect that Byte is output to the stream associated with S_or_a. put_byte(Byte) applies to the current output stream.
 
-Template: put_byte(@stream_or_alias, +byte)
+Templates and modes: put_byte(@stream_or_alias, +byte)
 
 ### Term Input and Output
 
@@ -637,7 +637,7 @@ These predicates enable a Prolog term to input from or output to a text stream. 
 
 read_term(S_or_a, Term, Options) is true if and only if Term unifies with T where T. is a read-term which has been constructed by inputting and parsing characters from the target stream. The argument Options determines the value of the read options in effect for the read.
 
-Template:read_term(@stream_or_alias, ?term, +read_options_list)
+Templates and modes:read_term(@stream_or_alias, ?term, +read_options_list)
 
 ### Writing terms
 
@@ -688,13 +688,13 @@ The initial operator table is given by:
     200	        fy	     - \
 
 
-Template:op(+integer,+operator_specifier, @atom_or_atom_list)
+Templates and modes:op(+integer,+operator_specifier, @atom_or_atom_list)
 
 **current_op/3**
 
 current_op(Priority, Op_specifier, Operator) is true if and only if Operator is an operator with properties given by Op_specifier and Priority
 
-Template:current_op(?integer, ?operator_specifier, ?atom)
+Templates and modes:current_op(?integer, ?operator_specifier, ?atom)
 
 ## Logic and Control
 
@@ -702,13 +702,13 @@ Template:current_op(?integer, ?operator_specifier, ?atom)
 
 \+(Term) is true iff and only if call(Term) is false.
 
-Template:\+(@callable_term)
+Templates and modes:\+(@callable_term)
 
 **once/1**
 
 once(Term) is true. once/1 is not re-executable.
 
-Template:once(@callable_term)
+Templates and modes:once(@callable_term)
 
 **repeat/0**
 
@@ -717,77 +717,8 @@ repeat.
 repeat:-
 repeat.
 
-Template: repeat
+Templates and modes: repeat
 
-## Atom Processing
-
-These predicates allow atomic terms to be processed as a string of characters or codes.
-
-**atom_length/2**
-
-atom_length(Atom, Length) is true if and only if the integer Length equals the number of characters in the name of the atom Atom.
-
-Template: atom_length(+atom, ?integer)
-
-**atom_concat/3**
-
-atom_concat(Start, End, Whole) is true if and only if Whole is the atom obtained by concatenating the characters of End to those of First. If Whole is instantiated then all decompositions of Whole can be obtained by back-tracking.
-
-Templates:
-
-`atom_concat(?atom, ?atom +atom)
-atom-concat(+atom, +atom, -atom)`
-
-**sub_atom/5**
-
-sub_atom(Atom, Before, Length, After, Sub_atom) is true if and only if Sub_atom is the sub atomof Atom of length Length that appears with Before characters preceding it and After characters following. It is re-executable.
-
-Template: sub_atom(+atom, ?integer, ?integer, ?integer, ?atom)
-
-**atom_chars/2**
-
-atom_chars(Atom, List) succeeds if and only if List is a list whose elements are the one character atoms that in order make up Atom.
-
-Templates:
-
-`atom_chars(+atom, ?character_list)
-atom_chars(-atom, +character_list)`
-
-**atom_codes/2**
-
-atom_codes(Atom, List) succeeds if and only if List is a list whose elements are the character codes that in order correspond to the characters that make up Atom.
-
-Templates:
-
-`atom_codes(+atom, ?character_code_list) 
-atom_codes(-atom, +character_code_list)`
-
-**char_code/2**
-
-char_code(Char, Code) succeeds if and only if Code is the character code that corresponds to the character Char.
-
-Templates:
-
-`char_code(+character, ?character_code) 
-char_code(-character, +character_code)`
-
-**number_chars/2**
-
-number_chars(Number, List) succeeds if and only if List is a list whose elements are the one character atoms that in order make up Number.
-
-Templates:
-
-`number_chars(+number, ?character_list) 
-number_chars(-number, +character_list)`
-
-**number_codes/2**
-
-number_codes(Number, CodeList) succeeds if and only if CodeList is a list whose elements are the codes for the one character atoms that in order make up Number.
-
-Templates:
-
-`number_codes(+number, ?character_list) 
-number_codes(-number, +character_list)`
 
 ## Implementation defined hooks
 
@@ -797,7 +728,7 @@ Conforming Prolog processors are required to support flags whose value can be se
 
 set_prolog_flag(Flag, Value) sets the Prolog flag Flag to the value Value. The goal either succeeds or raises an exception.
 
-Template: 
+Templates and modes: 
 
 `set_prolog_flag(+flag, @nonvar)`
 
@@ -805,7 +736,7 @@ Template:
 
 current_prolog_flag(Flag,Value) is true if and only if Flag is a supported flag and Value is its value. On backtracking the values of all supported flags can be determined.
 
-Template:
+Templates and modes:
 
 `current_prolog_flag(?flag, ?term)`
 
@@ -815,13 +746,13 @@ These predicates provide means for terminating a Prolog processor.
 
 halt exits the processor and returns to the system that invoked the processor.
 
-Template:
+Templates and modes:
 
 `halt.`
 
 halt(X) exits the processor and returns to the system that invoked the processor passing the value of X as a message.
 
-Template:
+Templates and modes:
 
 `halt(+int).`
 

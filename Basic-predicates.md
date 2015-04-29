@@ -207,14 +207,14 @@ Pred must be in the format name/arity, DBClassName must be derived from JIPClaus
 
 `JIP:-extern(foo/3, "MyPackage.JDBCdb", "file=foo.db+userid=me+pass=hello").`
 
-##halt/0, halt/1  
+##halt/0, halt/1  [ISO]
 
 halt.
 
 halt(Code).
 Exits from the execution of the interpreter with the code Code.
 
-##functor/3  
+##functor/3  [ISO]
 
 functor(Term, Name, Arity)
 
