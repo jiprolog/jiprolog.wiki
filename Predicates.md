@@ -11,6 +11,9 @@
 * [Term unification predicates](Term-unification-predicates)
 * [Term creation and decomposition predicates](Term-creation-and-decomposition-predicates)
 
+* [Arithmetic comparison predicates](Arithmetic-comparison-predicates)
+* [Arithmetic evaluation predicates](Arithmetic-evaluation-predicates)
+
 * [Byte input and output predicates](Byte-input-and-output-predicates)
 * [Character input and output predicates](Character-input-and-output-predicates)
 * [Term input and output predicates](Term-input-and-output-predicates)
