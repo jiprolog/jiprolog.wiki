@@ -1,41 +1,3 @@
-##=/2
-
-_term1 = term2_
-
-Succeeds if term1 and term2 unify.
-The following example tests that two given lists can be unified, and binds the variables as required:
-
-JIP:- [1,X,Y] = [Z,2,3].  
-
-yes  
-
-X = 2  
-
-Y = 3  
-
-Z = 1
-
-##\=/2
-
-_term1 \= term2_
-
-Succeeds if term1 does not unify with term2, and never binds any variables.
-The following call succeeds, because the two specified terms do not unify:
-
-JIP:- foo(bar) \= foo(sux).  
-
-yes
-
-The following call fails, because although the given terms are different, they can unify:
-
-JIP:-  foo(bar) \= foo(X).  
-
-no
-
-The \=/2 predicate is the exact opposite of =/2, and is effectively defined as:
-
-X \= Y :-
-   \+ X = Y.
 
 ## (#)/2
 
@@ -109,42 +71,6 @@ JIP:- 3 @&gt 2.
 
 Yes
 
-**=../2**  
-
-_Term =.. List_
-
-List is a list whose first element is the functor of the Term, and whose tail is the list of arguments of Term. 
-If Term is an uninstantiated variable, then List must be instantiated to a list of determinate length. A compound term will be constructed from the list. The functor of the term will be the head of the list, while the arguments of the term will be the tail of the list. If Term is not a variable, then the corresponding list is constructed and unified with List.
-
-The following call creates a compound term from the given list:
-
-JIP:- X =.. [likes,brian,Prolog]. <enter>  
-
-X = likes(brian, Prolog)
-
-When a single-element list is provided, an atomic term is returned:
-
-JIP:- X =.. [123]. <enter>  
-
-X = 123
-
-You can also convert a compound term into a list:
-
-JIP:- foo(bar) =.. L. <enter>  
-
-L = [foo, bar]
-
-The conversion can work in both directions at once, filling in any variables automatically:
-
-JIP:- foo(123, A, 789, bar) =.. [X, Y]. <enter>  
-
-A = 456 ,  
-
-X = foo ,  
-
-Y = [789, bar]
-
-The =../2 predicate is usually called "univ", and is widely used in meta-programming, where terms representing calls are pulled apart, modified as lists, and rebuilt into terms which are then executed.
 
 **!/0**  
 

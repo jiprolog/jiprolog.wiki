@@ -5,9 +5,11 @@
 * [Dynamic database predicates](Dynamic-database-predicates)
 * [List handling predicates](List-handling-predicates)
 * [File compiling and loading predicates](File-compiling-and-loading-predicates)
+
 * [Term testing predicates](Term-testing-predicates)
 * [Term comparison predicates](Term-comparison-predicates)
 * [Term unification predicates](Term-unification-predicates)
+* [Term creation and decomposition predicates](Term-creation-and-decomposition-predicates)
 
 * [Byte input and output predicates](Byte-input-and-output-predicates)
 * [Character input and output predicates](Character-input-and-output-predicates)
