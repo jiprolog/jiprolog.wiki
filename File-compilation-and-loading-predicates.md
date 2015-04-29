@@ -31,10 +31,10 @@ Yes
 
 A file can be specified using a full path, a relative path, or an URL of the type:
 
-- http://www.jiprolog/packages/hanoi.txt
-- file:/user/Prolog/foo.pl
-- jar://user/Prolog/prologarchive.jar#foo.pl
-- loc:/resource/file.pl' for reading file inside jiprolog.jar.
+- `http://www.jiprolog.com/packages/hanoi.txt`
+- `file:/user/Prolog/foo.pl`
+- `jar://user/Prolog/prologarchive.jar#foo.pl`
+- `loc:/resource/file.pl` for reading file inside jiprolog.jar.
 
 If Filename doesn't specify any extension, .pl is assumed.
 reconsult/1 is identical to consult. It is defined only for compatibility with other Prolog interpreters.
@@ -49,10 +49,10 @@ ensure_loaded(File)
 Loads or consults the file specified in `File`. If `File` refers to a Prolog file it is consulted. If `File` refers to a compiled Prolog if is loaded.
 The filename can be a full path, a relative path, or an URL of the type:
 
-- http://www.Prolog.com/foo.pl
-- file:/user/Prolog/foo.jip
-- jar://user/Prolog/prologarchive.jar#foo.pl
-- loc:/resource/file.pl' %for reading file inside jiprolog.jar.
+- `http://www.Prolog.com/foo.pl`
+- `file:/user/Prolog/foo.jip`
+- `jar://user/Prolog/prologarchive.jar#foo.pl`
+- `loc:/resource/file.pl` for reading file inside jiprolog.jar.
 
 
 ##load/1  
@@ -80,10 +80,10 @@ searchpath(Path)
 
 Set or get the current search path. The search path is the directory where `consult/1`, `load/1`, `tell/1-2`, and `see/1-2`  search for files. If `Path` is an unbounded variable, `Path` will be bound to the current search path. If `Path` is an atom representing a valid path the search path is set to its value. `Path` can be a relative path or an absolute path of the form:
 
-- d:\Prolog\
-- http://www.prolog.com
-- file:/user/prolog
-- jar://user/prolog/prologarchive.jar
+- `d:\Prolog\`
+- `http://www.prolog.com`
+- `file:/user/prolog`
+- `jar://user/prolog/prologarchive.jar`
 
 ```logtalk
 JIP:-searchpath(X).
@@ -95,13 +95,13 @@ Yes
 
 ##unconsult/1  
 
-unconsult(filename)
+unconsult(File)
  
-Abolishes all clauses previously consulted or loaded in the file specified by FileName.  
+Abolishes all clauses previously consulted or loaded in the file specified by `File`.  
 
 
 ##unload/1  
 
-unload(FileName)
+unload(File)
 
-Abolishes all clauses previously consulted or loaded in the file specified by FileName.  
+Abolishes all clauses previously consulted or loaded in the file specified by `File`.  

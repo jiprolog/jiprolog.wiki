@@ -57,11 +57,11 @@ Succeeds if `Term` is instantiated to a list.
 
 ##length/2  
 
-length(List, Length)
+length(Term, Length)
 
 gets the length of a Prolog term. 
 This predicate can also be used to create a list of either a specified or infinite length.
-If `Term` is unbound and `Length` is an integer, `Term` will be unified with a list of variables of the specified `Length``.
+If `Term` is unbound and `Length` is an integer, `Term` will be unified with a list of variables of the specified `Length`.
 
 ```logtalk
 JIP:- length( Term, 3 ).
@@ -71,7 +71,7 @@ Term = [_32356,_32358,_32360]
 If both `Term` and `Length` are unbound, `Term` will be unified, through backtracking, with a list of variables of increasing `Length`:
 
 ```logtalk
-JIP:- length( Term, Length ). 
+JIP:- length(Term, Length). 
 Term = [] ,
 Length = 0
 Yes. more (y/n)?: y
@@ -92,9 +92,9 @@ Succeeds if `Term` is currently instantiated to a list.
 
 ##member/2  
 
-member(element, list)
+member(Element, List)
 
-Succeeds if element is a member of the list list.
+Succeeds if `Element` is a member of the list `List`.
 If element is instantiated, `member/2` will check that it is a member of the list (if list is a variable, it will be bound to a list that contains element).
 If element is a variable, it will be bound to the first element of list. On backtracking, it will be bound to successive elements of list.
 

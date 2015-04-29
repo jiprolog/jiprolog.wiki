@@ -4,7 +4,7 @@
 * [Definite Clause Grammar predicates](Definite-Clause-Grammar-predicates)
 
 * [List handling predicates](List-handling-predicates)
-* [File compiling and loading predicates](File-compiling-and-loading-predicates)
+* [File compilation and loading predicates](File-compilation-and-loading-predicates)
 * [Operating-system access predicates](Operating-system-access-predicates)
 
 * [Java Reflection predicates](Java-Reflection-predicates)
