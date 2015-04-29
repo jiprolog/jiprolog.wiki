@@ -5,7 +5,9 @@ abolish_files(Files)
 
 Delete all predicates defined in the files contained in the list `Files`.
 
-`JIP:-abolish_files(['foo1.pl', 'foo2.pl'|'foo1.pl', 'foo2.pl'])`
+```logtalk
+JIP:-abolish_files(['foo.pl', 'bar.pl'])
+```
 
 ## compile/1  
 
@@ -55,20 +57,20 @@ The filename can be a full path, a relative path, or an URL of the type:
 - `loc:/resource/file.pl` for reading file inside jiprolog.jar.
 
 
-## load/1  
+## load/1
 
 load(File)
 
 Loads a compiled Prolog file (`.jip`).
 The `compile/1` and `load/1` predicates are useful for distributing a Prolog program in an unreadable format (see the section [How to compile and distribute a Prolog program](How-to-compile-and-distribute-a-Prolog-program)).
 
-## load_files/1  
+## load_files/1
 
 load(Files)
 
 Loads all files in the list `Files`.
 
-## load_library/1  
+## load_library/1
 
 load_library(File)
 

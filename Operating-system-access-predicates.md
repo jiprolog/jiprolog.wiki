@@ -1,70 +1,145 @@
 
 # File-system built-in predicates
 
-* `chdir/1`  
+## dir/0
 
-* `delete_directory/1`  
-
-* `exists_directory/1`  
-
-* `make_directory/1`  
-
-* `working_directory/2`  
+Lists all file in the current directory.
 
 
-* `delete_file/1`  
+## dir/1
 
-* `exists_file/1`  
+dir(Directory)
+
+Lists all file in the the directory `Directory`.
 
 
-* `file_attributes/7`  
+## chdir/1
 
-* `file_base_name/2`  
+chdir(Directory)
 
-* `file_name_extension/2`  
+Changes the current directory to `Directory`.
+
+
+## delete_directory/1
+
+delete_directory(Directory)
+
+
+## exists_directory/1
+
+exists_directory(Directory)
+
+True of the directory `Directory` exists.
+
+
+## make_directory/1
+
+Makes a new `Directory` directory.
+
+
+## working_directory/2
+
+working_directory(Old, New)
+
+Unifies `Old` with the current directory and sets the current directory to `New`.
+
+
+## delete_file/1
+
+delete_file(File)
+
+
+## exists_file/1
+
+exists_file(File)
+
+True if the file `File` exists.
+
+
+## file_attributes/7
+
+file_attributes(File, Name, Extension, Directory, Path, Size, Time)
+
+
+## file_directory_name/2
+
+file_directory_name(File, Directory)
+
+
+## file_base_name/2
+
+file_base_name(File, Basename)
+
+
+## file_name_extension/2
+
+file_name_extension(File, Extension)
 
 
 # Shell and process built-in predicates
 
-* `getenv/2`  
+## getenv/2
 
-* `pid/1`  
+getenv(Variable, Value)
 
-
-* `shell/2`  
-
-* `shell/1`  
+Unifies `Value` with the value of the environment variable `Variable`. Fails if the environment variable is not defined.
 
 
-* `sleep/1`  
+## pid/1
 
-* `wait/1`  
+pid(PID)
+
+Unifies `PID` with the identifier of the current process.
+
+
+## shell/2
+
+shell(Command, Status)
+
+Executes the command `Command` in a new shell and unifies`Status` with its exit status.
+
+
+## shell/1
+
+shell(Command)
+
+Executes the command `Command` in a new shell.
+
+
+## sleep/1
+
+sleep(Milliseconds)
+
+Sleeps the current process the specified number of mili-seconds.
+
+
+## wait/1
 
 
 # Date and time built-in predicates
 
-* `get_time/1`  
+## get_time/1
 
-* `time/8`  
+## time/8
 
-* `time/7`  
+## time/7
 
-* `time/5`  
+## time/5
 
-* `time/4`  
+## time/4
 
-* `time/1`  
+## time/1
 
-* `convert_time/8`  
+## convert_time/8
 
-* `date/4`  
+## date/4
 
-* `date/3`  
+## date/3
 
 
 # Runtime statistics built-in predicates
 
-* `ms/2`  
+## ms/2
 
-* `statistics/0`  
+## statistics/0
 
