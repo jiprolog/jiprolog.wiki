@@ -257,7 +257,7 @@ Currently the supported bridge are:
 -	prolog
 Ex. 
 
-`JIP:-declare_extern(jdbc, employee/5, "sun.jdbc.odbc.JdbcOdbcDriver,jdbc:odbc:EmpoloyeeDSN,table:Employee,user,password").{br}
+`JIP:-declare_extern(jdbc, employee/5, "sun.jdbc.odbc.JdbcOdbcDriver,jdbc:odbc:EmpoloyeeDSN,table:Employee,user,password").
 Yes
 `
 

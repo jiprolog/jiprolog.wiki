@@ -108,12 +108,12 @@ Term greater than
 Term greater than or equal to.
 
 
-`'@=<'(@term,@term){br}
-'=='(@term,@term){br}
-'\=='(@term,@term){br}
-'@<'(@term,@term){br}
-'@>'(@term,@term){br}
-'@>='(@term,@term){br}
+`'@=<'(@term,@term)
+'=='(@term,@term)
+'\=='(@term,@term)
+'@<'(@term,@term)
+'@>'(@term,@term)
+'@>='(@term,@term)
 `
 
 ## Term Creation and Decomposition
