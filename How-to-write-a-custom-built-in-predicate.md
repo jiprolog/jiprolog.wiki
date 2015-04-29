@@ -68,14 +68,14 @@ Compile your class and put the `.class` file in `myjar.jar` archive, then load i
 
 ```logtalk
 JIP:-load_library('myjar.jar')
-yes
+Yes
 ```
 
 Now call your custom predicate by typing:
 
 ```logtalk
 JIP:-xcall("RandomNumberGen3", [1, 10, X]).
-yes
+Yes
 X = 8
 more (y/n):
 ```

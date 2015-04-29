@@ -3,7 +3,7 @@ To link such view to the predicate `myPred/2` type:
 ```logtalk
 % this is not needed with JIPrologIDE and JIPConsole
 JIP:-load_library('jipxdb.jar').
-yes
+Yes
 
 JIP:-extern(myPred/2, "com.ugos.JIProlog.extensions.database.JDBCClausesDatabase", 
 "sun.jdbc.odbc.JdbcOdbcDriver,jdbc:odbc:myDSN,sql:SELECT FIELD1, FIELD2 FROM myTable").

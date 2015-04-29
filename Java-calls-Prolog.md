@@ -1,5 +1,5 @@
 
-_JIPEngine_ is the main class. It supplies the methods to initialize the Prolog interpreter, to submit and manage queries, to consult/unconsult files, and to set several interpreter properties. In addition there are several classes that wrap Prolog terms such as atoms, lists, clauses, etc. Some of them are: _JIPTerm, JIPAtom , JIPList_, etc. (all those classes are described in depth in the javadoc documentation in the JIProlog distribution)
+`JIPEngine` is the main class. It supplies the methods to initialize the Prolog interpreter, to submit and manage queries, to consult/unconsult files, and to set several interpreter properties. In addition there are several classes that wrap Prolog terms such as atoms, lists, clauses, etc. Some of them are: `JIPTerm`, `JIPAtom`, `JIPList`, etc. (all those classes are described in depth in the javadoc documentation in the JIProlog distribution)
 
 Prolog queries can be submitted synchronously or asynchronously. 
 

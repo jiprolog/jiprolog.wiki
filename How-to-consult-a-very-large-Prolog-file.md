@@ -1,7 +1,7 @@
 ```logtalk
 JIP:- extern(yourpredicate/n, 'com.ugos.JIProlog.extensions.database.PrologClausesDatabase'
 "yourprologfile.pl").
-yes
+Yes
 ```
 
 In this way `yourpredicate/n` is linked to the facts in `yourprologfile.pl` and can be used as a standard predicate.

@@ -46,7 +46,7 @@ If First, Second and Whole are instantiated, then test that the Whole list begin
 ```logtalk
 JIP:-append ([a,b,c,d], [1,2,3,4],[a,b,c,d,1,2,3,4] ).  
 
-yes.
+Yes.
 ```
 
 ## cons/1  
