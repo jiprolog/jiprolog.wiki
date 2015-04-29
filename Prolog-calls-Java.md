@@ -8,6 +8,3 @@ The third one allows to query external database of clauses by using Java, JDBC o
 * [Custom built-in predicates](Custom-built-in-predicates)
 * [Java Reflection predicates](Java Reflection predicates)
 * [Prolog to external databases](Prolog to RDBMS)
-
-
-

@@ -3,7 +3,7 @@ The following method:
 ```java
 JIPTerm JIPTermParser.parseTerm(String strTerm)
 ```
-creates a Prolog term from a string if it represents a valid Prolog term, otherwise it raises a JIPSyntaxErrorException.
+creates a Prolog term from a string if it represents a valid Prolog term, otherwise it raises a `JIPSyntaxErrorException`.
 
 The following are valid parsing procedures:
 

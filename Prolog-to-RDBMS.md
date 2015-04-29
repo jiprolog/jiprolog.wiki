@@ -6,7 +6,7 @@ JIProlog provides a way to dynamically link a Prolog predicate to a table stored
 Currently JIProlog provides the bridges to link:
 
 * JDBC databases
-* token separated text files 
+* Token separated text files 
 * Prolog format files.
 * Android sqlite database
 
@@ -42,10 +42,9 @@ E = 3000
 
 JIProlog allows also to implement one's own custom bridge to an external database. It supplies two abstract classes by which to implement custom bridges. 
 
-This section is discussed more in depth in the following sections:
+This subject is discussed in more depth in the following sections:
 
 * [How to link a JDBC external database of clauses](How to link a JDBC external database of clauses)
 * [How to link a table](How to link a table)
 * [How to link a view specified by an SQL SELECT query](How to link a view specified by an SQL SELECT query)
 * [How to write a custom bridge to an external database of clauses](How to write a custom bridge to an external database of clauses)
-
