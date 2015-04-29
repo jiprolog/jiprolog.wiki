@@ -2,7 +2,7 @@
 
 \\+ Goal
 
-Logical Not. Fails if goal succeeds.
+Negation as failure. Fails if `Goal` succeeds.
 
 
 ##false/0  [ISO]
