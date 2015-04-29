@@ -1,4 +1,8 @@
-Updated for version 4.0.13.2.
+JIProlog offers a high degree of compliance with official and de facto Prolog standards. This includes both the ISO/IEC 13211-1 Prolog Standard - General Core (and its latest official revisions) plus work originating from the Prolog Commons initiative.
+
+JIProlog builds are regularly tested with the latest version available of the Prolog conformance suite distributed with [Logtalk](http://logtalk.org/). The contents of this section are expected to reflect the latest build of JIProlog. We plan on fixing most existing compliance issues in future builds.
+
+**Updated for version 4.0.13.2.**
 
 ## Deviations from the standard
 
