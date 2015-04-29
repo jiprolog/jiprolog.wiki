@@ -5,7 +5,7 @@ The second one allows to manage directly Java objects from Prolog through the Ja
 
 The third one allows to query external database of clauses by using Java, JDBC or other data source:
 
-* <Custom Built-in Predicates>
+* [Custom built-in predicates](Custom-built-in-predicates)
 * [Java Reflection predicates](Java Reflection predicates)
 * [Prolog to external databases](Prolog to RDBMS)
 
