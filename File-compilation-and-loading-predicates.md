@@ -60,7 +60,7 @@ The filename can be a full path, a relative path, or an URL of the type:
 load(File)
 
 Loads a compiled Prolog file (`.jip`).
-The `compile/1` and `load/1` predicates are useful for distributing a Prolog program in an unreadable format (see the section "How to compile and distribute a Prolog program" in the appendix A)
+The `compile/1` and `load/1` predicates are useful for distributing a Prolog program in an unreadable format (see the section [How to compile and distribute a Prolog program](How-to-compile-and-distribute-a-Prolog-program)).
 
 ##load_files/1  
 
@@ -70,7 +70,7 @@ Loads all files in the list `Files`.
 
 ##load_library/1  
 
-load_library(FileName)
+load_library(File)
 
 Load an extensions library. The library should be a valid `.jar` file containing a set of extension classes. If in the `.jar` there is a file named `init.pl` it is consulted as any other Prolog file. 
 
