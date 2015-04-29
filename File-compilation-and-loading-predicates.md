@@ -13,7 +13,7 @@ compile(File)
 
 Compiles the source file specified by filename. The result is a file with the extension `.jip` containing the compiled version of  the program specified by filename.
 Compiled program can be read and load in JIProlog using the `load/1` predicate.
-The `compile/1` and `load/1` predicates are useful to distribute your Prolog program in an unreadable format (see the section "How to compile and distribute a Prolog program" in the appendix A) 
+The `compile/1` and `load/1` predicates are useful to distribute your Prolog program in an unreadable format (see the section [How to compile and distribute a Prolog program](How-to-compile-and-distribute-a-Prolog-program)). 
 
 ## consult/1, reconsult/1
 
@@ -39,7 +39,7 @@ A file can be specified using a full path, a relative path, or an URL of the typ
 If Filename doesn't specify any extension, .pl is assumed.
 reconsult/1 is identical to consult. It is defined only for compatibility with other Prolog interpreters.
 
-Note: JIProlog allows consulting files containing up to 5000 clauses. It is due to the optimization of the memory and the computational speed. If you need to consult a larger file you can declare it as an external database of clauses (see the section "How to consult a very large Prolog file" in the appendix A). 
+Note: JIProlog allows consulting files containing up to 5000 clauses. It is due to the optimization of the memory and the computational speed. If you need to consult a larger file you can declare it as an external database of clauses (see the section [How to compile and distribute a Prolog program](How-to-compile-and-distribute-a-Prolog-program)). 
 
 
 ## ensure_loaded/1  
