@@ -19,5 +19,5 @@ The source code is available on GitHub:
 ### JIProlog Development
 
 * JIProlog Development Environment  
-* JIProlog stand-alone Interpreter  
+* [JIProlog stand-alone Interpreter](JIProlog-Console)
 * JIProlog SDK
