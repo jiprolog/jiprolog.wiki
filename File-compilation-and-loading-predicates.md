@@ -9,11 +9,11 @@ Delete all predicates defined in the files contained in the list `Files`.
 
 ##compile/1  
 
-compile(filename)
+compile(File)
 
-Compiles the source file specified by filename. The result is a file with the extension .jip containing the compiled version of  the program specified by filename.
+Compiles the source file specified by filename. The result is a file with the extension `.jip` containing the compiled version of  the program specified by filename.
 Compiled program can be read and load in JIProlog using the `load/1` predicate.
-compile/1 and load/1 are very useful to distribute your Prolog program in an unreadable format (see the section "How to compile and distribute a Prolog program" in the appendix A) 
+The `compile/1` and `load/1` predicates are useful to distribute your Prolog program in an unreadable format (see the section "How to compile and distribute a Prolog program" in the appendix A) 
 
 ##consult/1, reconsult/1
 
@@ -59,8 +59,8 @@ The filename can be a full path, a relative path, or an URL of the type:
 
 load(File)
 
-Loads a compiled Prolog file (.jip).
-compile/1 and load/1 are useful for distributing a Prolog program in an unreadable format (see the section "How to compile and distribute a Prolog program" in the appendix A)
+Loads a compiled Prolog file (`.jip`).
+The `compile/1` and `load/1` predicates are useful for distributing a Prolog program in an unreadable format (see the section "How to compile and distribute a Prolog program" in the appendix A)
 
 ##load_files/1  
 
