@@ -115,31 +115,69 @@ Sleeps the current process the specified number of mili-seconds.
 
 ## wait/1
 
+Same as `sleep/1`.
+
 
 # Date and time built-in predicates
 
 ## get_time/1
 
-## time/8
+get_time(Time)
 
-## time/7
+Returns the current time.
 
-## time/5
-
-## time/4
 
 ## time/1
 
+Same as `get_time/1`.
+
+
+## time/8
+
+time(Time, Year, Month, Day, Hours, Minutes, Seconds, Milliseconds)
+
+
+## time/7
+
+time(Year, Month, Day, Hours, Minutes, Seconds, Milliseconds)
+
+
+## time/5
+
+time(Time, Hours, Minutes, Seconds, Milliseconds)
+
+
+## time/4
+
+time(Hours, Minutes, Seconds, Milliseconds)
+
+
 ## convert_time/8
+
+convert_time(Time, Year, Month, Day, Hours, Minutes, Seconds, Milliseconds)
+
 
 ## date/4
 
+date(Time, Year, Month, Day)
+
+
 ## date/3
+
+date(Year, Month, Day)
 
 
 # Runtime statistics built-in predicates
 
 ## ms/2
 
+ms(Call, Milliseconds)
+
+Unifies `Milliseconds` with the time required to prove `Goal`.
+
 ## statistics/0
+
+statistics
+
+Prints runtime statistics.
 
