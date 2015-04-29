@@ -19,7 +19,7 @@ Handle = #12345
 
 JIP:-create_object('java.lang.StringBuffer', [], Handle). 
 Yes
-Handle = #67890`
+Handle = #67890
 ```
 
 ## invoke/4
@@ -28,14 +28,15 @@ invoke(Handle, MethodProto, Params, RetVal)
 
 Invokes the method specified in `MethodProto` on the object or class referenced by `Handle` passing the parameters specified in `Params`. If the invocation succeeds RetVal is unified with the value returned by the method. `Handle` can be a reference to an object obtained by `create_object/3` or can be a class name. The former case causes a call to an object method. The latter case causes a call to class method (static).
 `MethodProto` can be a functor or an atom. In the former case the functor name specifies the method name while the parameters specify the class of the method parameters. In the latter case method is assumed having no parameters and `Params` must be `[]`.
-Es.
+
+Example:
 
 ```logtalk
 JIP:-invoke('#12345', substring(int, int), [0, 5], RetVal).
 Yes
 RetVal = Hello
 
-JIP:-invoke('java.lang.String', valueOf(int), &#0091;5&#0093, RetVal).
+JIP:-invoke('java.lang.String', valueOf(int), [5], RetVal).
 Yes
 RetVal = 5
 ```
@@ -116,7 +117,7 @@ Example:
 ```logtalk
 JIP:-get_fields('java.lang.String',X).
 Yes
-X = &#0091;CASE_INSENSITIVE_ORDER&#0093;
+X = [CASE_INSENSITIVE_ORDER]
 ```
 
 
