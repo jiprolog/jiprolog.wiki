@@ -1,4 +1,5 @@
 * [Control constructs](Control-constructs)
+* [Logic and control predicates](Logic-and-control-predicates)
 
 * [ISO Prolog predicates](ISO-Prolog-predicates)
 

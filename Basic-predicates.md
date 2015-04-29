@@ -120,12 +120,6 @@ _If -> Then ; Else._
 
 IF - THEN - ELSE construct. This predicate succeeds if IF succeeds and THEN Succeeds or if IF fails and ELSE succeeds. It performs a "local cut" after executing its first goal, preventing backtracking into it.
 
-**\+/1**  
-
-_\+ Goal._
-
-Logical Not. Fails if goal succeeds.
-
 ##abort/0
 
 _abort._
@@ -219,11 +213,6 @@ halt.
 
 halt(Code).
 Exits from the execution of the interpreter with the code Code.
-
-##fail/0, false/0  
-
-
-Always fails. Can be used to force backtracking in a query.
 
 ##functor/3  
 
