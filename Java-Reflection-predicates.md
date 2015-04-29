@@ -1,4 +1,4 @@
-##create_object/3
+## create_object/3
 
 create_object(ConstructorProto, Params, Handle)
 
@@ -22,7 +22,7 @@ Yes
 Handle = #67890`
 ```
 
-##invoke/4
+## invoke/4
 
 invoke(Handle, MethodProto, Params, RetVal)
 
@@ -40,7 +40,7 @@ Yes
 RetVal = 5
 ```
 
-##get/3
+## get/3
 
 get(Handle, FieldName, Value)
 
@@ -59,7 +59,7 @@ Yes
 Value = \`
 ```
 
-##get_class/2
+## get_class/2
 
 get_class(Handle, ClassName)
 
@@ -73,7 +73,7 @@ Yes
 ClassName = java.lang.String
 ```
 
-##get_constructors/2
+## get_constructors/2
 
 get_constructors(Handle, MethodList)
 
@@ -88,7 +88,7 @@ X = [java.lang.Integer(java.lang.String), java.lang.Integer(int)]
 ```
 
 
-##get_methods/2
+## get_methods/2
 
 get_methods(Handle, MethodList)
 
@@ -104,7 +104,7 @@ MethodList = [hashCode, getClass, wait(long, int), wait, wait(long), equals(java
 ```
 
 
-##get_fields/2
+## get_fields/2
 
 get_fields(Handle, FieldList)
 
@@ -120,7 +120,7 @@ X = &#0091;CASE_INSENSITIVE_ORDER&#0093;
 ```
 
 
-##set/3
+## set/3
 
 set(Handle, FieldName, Val)
 
@@ -135,7 +135,7 @@ Yes
 ```
 
 
-##release_object/1
+## release_object/1
 
 release_object(Handle)
 

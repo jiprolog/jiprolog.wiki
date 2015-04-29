@@ -9,12 +9,12 @@ The source code is available on GitHub:
 [https://github.com/jiprolog/](https://github.com/jiprolog/)
 
 
-### Prolog resources and tutorials
+## # Prolog resources and tutorials
 
 * [comp.lang.prolog FAQ](http://www.logic.at/prolog/faq/)
 
 
-### JIProlog Development
+## # JIProlog Development
 
 * [JIProlog Development Environment](JIProlog Development Environment)  
 * <JIProlog stand-alone Interpreter>  

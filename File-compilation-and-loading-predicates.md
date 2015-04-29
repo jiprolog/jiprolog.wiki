@@ -1,5 +1,5 @@
 
-##abolish_files/1
+## abolish_files/1
 
 abolish_files(Files)
 
@@ -7,7 +7,7 @@ Delete all predicates defined in the files contained in the list `Files`.
 
 `JIP:-abolish_files(['foo1.pl', 'foo2.pl'|'foo1.pl', 'foo2.pl'])`
 
-##compile/1  
+## compile/1  
 
 compile(File)
 
@@ -15,7 +15,7 @@ Compiles the source file specified by filename. The result is a file with the ex
 Compiled program can be read and load in JIProlog using the `load/1` predicate.
 The `compile/1` and `load/1` predicates are useful to distribute your Prolog program in an unreadable format (see the section "How to compile and distribute a Prolog program" in the appendix A) 
 
-##consult/1, reconsult/1
+## consult/1, reconsult/1
 
 consult(File), consult([File1, File2, ...])
 
@@ -42,7 +42,7 @@ reconsult/1 is identical to consult. It is defined only for compatibility with o
 Note: JIProlog allows consulting files containing up to 5000 clauses. It is due to the optimization of the memory and the computational speed. If you need to consult a larger file you can declare it as an external database of clauses (see the section "How to consult a very large Prolog file" in the appendix A). 
 
 
-##ensure_loaded/1  
+## ensure_loaded/1  
 
 ensure_loaded(File)
 
@@ -55,26 +55,26 @@ The filename can be a full path, a relative path, or an URL of the type:
 - `loc:/resource/file.pl` for reading file inside jiprolog.jar.
 
 
-##load/1  
+## load/1  
 
 load(File)
 
 Loads a compiled Prolog file (`.jip`).
 The `compile/1` and `load/1` predicates are useful for distributing a Prolog program in an unreadable format (see the section [How to compile and distribute a Prolog program](How-to-compile-and-distribute-a-Prolog-program)).
 
-##load_files/1  
+## load_files/1  
 
 load(Files)
 
 Loads all files in the list `Files`.
 
-##load_library/1  
+## load_library/1  
 
 load_library(File)
 
 Load an extensions library. The library should be a valid `.jar` file containing a set of extension classes. If in the `.jar` there is a file named `init.pl` it is consulted as any other Prolog file. 
 
-##searchpath/1  
+## searchpath/1  
 
 searchpath(Path)
 
@@ -93,14 +93,14 @@ JIP:-searchpath('c:/code/myprolog/').
 Yes
 ```
 
-##unconsult/1  
+## unconsult/1  
 
 unconsult(File)
  
 Abolishes all clauses previously consulted or loaded in the file specified by `File`.  
 
 
-##unload/1  
+## unload/1  
 
 unload(File)
 

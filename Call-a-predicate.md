@@ -1,5 +1,5 @@
 
-## Synchronous calls
+##  Synchronous calls
 
 A synchronous call can be made by the method:
 
@@ -18,7 +18,7 @@ checks if the goal has another choice-point i.e. there are is another solution o
 See also the section “How to call the interpreter synchronously” in the appendix A.
 
 
-## Asynchronous calls
+##  Asynchronous calls
 
 An asynchronous call can be made by the method:
 

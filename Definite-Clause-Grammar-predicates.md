@@ -1,12 +1,12 @@
 
-##phrase/2  
+## phrase/2  
 
 phrase(Phrase, List)
 
 Invokes the currently defined grammar rules in order to parse a sequence of symbols.
 It succeeds if `List` is a phrase of type `Phrase` (according to the current grammar rules).
 
-##phrase/3  
+## phrase/3  
 
 phrase(Phrase, List, Rest)
 

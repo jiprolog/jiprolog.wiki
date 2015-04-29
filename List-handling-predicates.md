@@ -1,5 +1,5 @@
 
-##append/3
+## append/3
 
 append(First, Second, Whole)
 
@@ -49,13 +49,13 @@ JIP:-append ([a,b,c,d], [1,2,3,4],[a,b,c,d,1,2,3,4] ).
 yes.
 ```
 
-##cons/1  
+## cons/1  
  
 cons(Term)
 
 Succeeds if `Term` is instantiated to a list.
 
-##length/2  
+## length/2  
 
 length(Term, Length)
 
@@ -84,13 +84,13 @@ Term = [_32580,_34760] ,
 Length = 2
 ```
 
-##lst/1  
+## lst/1  
 
 lst(Term)
 
 Succeeds if `Term` is currently instantiated to a list.
 
-##member/2  
+## member/2  
 
 member(Element, List)
 
@@ -99,14 +99,14 @@ If element is instantiated, `member/2` will check that it is a member of the lis
 If element is a variable, it will be bound to the first element of list. On backtracking, it will be bound to successive elements of list.
 
 
-##nil/1  
+## nil/1  
 
 nil(Term)
 
 Succeeds if `Term` is instantiated to `[]`.
 
 
-##reverse/2  
+## reverse/2  
 
 reverse(List, Reversed)
 
