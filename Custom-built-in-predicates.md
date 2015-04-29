@@ -4,7 +4,7 @@ public class MyCustomBuiltIn extends JIPXCall
 and implement two abstract methods:
 
 ```java
-boolean JIPXCall.unify(JIPCons params, Hashtable varsTbl)
+boolean JIPXCall.unify(JIPCons params,Hashtable varsTbl)
 
 boolean JIPXCall.hasMoreChoicePoints()
 ```

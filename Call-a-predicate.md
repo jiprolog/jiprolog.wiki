@@ -7,7 +7,7 @@ A synchronous call can be made using the method:
 JIPQuery JIPEngine.openSynchronousQuery(JIPTerm query)
 ```
 
-It returns a JIPQuery object that gives the methods to invoke the interpreter synchronously: 
+It returns a JIPQuery object that gives the methods to invoke the interpreter synchronously:
 
 ```java
 JIPTerm JIPQuery.nextSolution()

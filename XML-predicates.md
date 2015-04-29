@@ -28,7 +28,7 @@ It can be used to create a CDATA object.
 
 `xml_child(Element)`
 
-Succeeds if `Element` can be a child of some element, that is: CDATA, Comment, Text, Element, Processing Instruction.
+Succeeds if `Element` can be a child of some element, that is: CDATA, Comment, Text, Element, or Processing Instruction.
 
 ## xml_comment/2  
 
@@ -107,14 +107,14 @@ Succeeds if `Element` has an attribute with name `Name` and unifies `Attribute` 
 
 `xml_object(Element)`
 
-Succeeds if Element is an xml object, that is: CDATA, Comment, Text, Element, Processing Instruction, Document, DocumentType, Attribute
+Succeeds if Element is an XML object, that is: CDATA, Comment, Text, Element, Processing Instruction, Document, DocumentType, or Attribute.
 
 ## xml_object_name/2  
 
 `xml_object(Element, Name)`
 
-Succeeds if Name unifies with Element ‘s Name. 
-Note: only Element, Attribute, Processing Instruction and DocumentType objects has a Name
+Succeeds if `Name` unifies with `Element` name. 
+Note: only Element, Attribute, Processing Instruction and DocumentType objects have a Name.
 
 ## xml_object_type/2  
 
@@ -127,14 +127,14 @@ Succeeds if `Type` unifies with the `Element` type.
 `xml_object_value(Element, Value)`
 
 Succeeds if `Value` unifies with `Element` value.
-Note: only Attribute CDATA, Text, Comment, and Processing Instruction has a Value
+Note: only Attribute CDATA, Text, Comment, and Processing Instruction have a value.
 
 ## xml_pi/3  
 
 `xml_pi(Name, Content, PITerm)`
 
 Succeeds if PITerm unifies with the term `xml_pi(Name, Content)`
-It can be used to create a processing instruction object 
+It can be used to create a processing instruction object.
 
 ## xml_read _document/1  
 
@@ -142,20 +142,20 @@ It can be used to create a processing instruction object
 
 Reads an XML document from the current input stream.
 The document is validated if it specifies a DTD.
-Note: input stream cannot be the user input stream
+
+Note: input stream cannot be the user input stream.
 
 ## xml_read _document/2  
 
 `xml_read_document(Handle, Term)`
 
-Reads an XML document from the input stream pointed by Handle
-The document is validated if it specifies a DTD.
+Reads an XML document from the input stream pointed by `Handle` and unifies it with `Term`. The document is validated if it specifies a DTD.
 
 ## xml_remove_attribute/3  
 
 `xml_remove_attribute(Attribute, Element, NewElement)`
 
-Removes Attribute to the attribute list of Element and unifies the result with NewElement.
+Removes `Attribute` from the attribute list of `Element` and unifies the result with `NewElement`.
 
 ## xml_remove_child/3  
 

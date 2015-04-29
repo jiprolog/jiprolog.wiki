@@ -19,7 +19,8 @@ The `compile/1` and `load/1` predicates are useful to distribute your Prolog pro
 
 ## consult/1, reconsult/1
 
-consult(File), consult([File1, File2, ...])
+consult(File)
+consult([File1, File2, ...])
 
 Loads a source file or a list of source files.  
 
@@ -38,8 +39,8 @@ A file can be specified using a full path, a relative path, or an URL of the typ
 - `jar://user/Prolog/prologarchive.jar#foo.pl`
 - `loc:/resource/file.pl` for reading file inside jiprolog.jar.
 
-If Filename doesn't specify any extension, .pl is assumed.
-reconsult/1 is identical to consult. It is defined only for compatibility with other Prolog interpreters.
+If no file name extension is specified, `.p`l is assumed.
+The predicate `reconsult/1` is identical to `consult/1`. It is defined only for compatibility with other Prolog interpreters.
 
 Note: JIProlog allows consulting files containing up to 5000 clauses. It is due to the optimization of the memory and the computational speed. If you need to consult a larger file you can declare it as an external database of clauses (see the section [How to compile and distribute a Prolog program](How-to-compile-and-distribute-a-Prolog-program)). 
 
@@ -66,7 +67,7 @@ The `compile/1` and `load/1` predicates are useful for distributing a Prolog pro
 
 ## load_files/1
 
-load(Files)
+load_files(Files)
 
 Loads all files in the list `Files`.
 

@@ -20,5 +20,5 @@ JIPAtom quotedAtom = (JIPAtom)termParser.parseTerm("'Hello World'");
 
 JIPFunctor functor = (JIPFunctor)termParser.parseTerm("write('Hello World')");
 
-JIPList list = (JIPList)termParser.parseTerm("['Hello World']");
+JIPList list = (JIPList)termParser.parseTerm("['HelloWorld']");
 ```

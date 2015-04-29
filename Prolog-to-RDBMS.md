@@ -1,5 +1,5 @@
 
-The typical use is when you need to manage in Prolog a lot of facts that change dynamically and not deterministically. In this case it is preferable to have dynamic links to them. 
+The typical use is when you need to manage in Prolog a lot of facts that change dynamically and not deterministically. In this case it is preferable to have dynamic links to them.
 
 JIProlog provides a way to dynamically link a Prolog predicate to a table stored in an external database. After the link has been established the linked predicate can be called in Prolog as any other predicate and each change in the table is viewed immediately in Prolog.
 
@@ -8,7 +8,7 @@ Currently JIProlog provides the bridges to link:
 * JDBC databases
 * token separated text files 
 * Prolog format files.
-* Android sqlite database 
+* Android sqlite database
 
 As an example, to link the predicate `employee/5` to the table `Employee` with five columns in `samples/ExternalDB` directory connected via `JIPTextClausesDatabase` type the following:
 
