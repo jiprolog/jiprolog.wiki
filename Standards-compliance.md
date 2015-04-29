@@ -1,4 +1,9 @@
-JIProlog offers a high degree of compliance with official and de facto Prolog standards. This includes both the ISO/IEC 13211-1 Prolog Standard - General Core (and its latest official revisions) plus work originating from the Prolog Commons initiative.
+JIProlog offers a high degree of compliance with official and de facto Prolog standards. This includes:
+
+- [ISO/IEC 13211-1:1995(en) Information technology — Programming languages — Prolog — Part 1: General core](https://www.iso.org/obp/ui/#iso:std:iso-iec:13211:-1:ed-1:v1:en)
+- [ISO/IEC 13211-1:1995/Cor.1:2007(en) Information technology — Programming languages — Prolog — Part 1: General core TECHNICAL CORRIGENDUM 1](https://www.iso.org/obp/ui/#iso:std:iso-iec:13211:-1:ed-1:v1:cor:1:v1:en)
+- [ISO/IEC 13211-1:1995/Cor.2:2012(en) Information technology — Programming languages — Prolog — Part 1: General core TECHNICAL CORRIGENDUM 2](https://www.iso.org/obp/ui/#iso:std:iso-iec:13211:-1:ed-1:v1:cor:2:v1:en)
+- work originating from the [Prolog Commons initiative](http://www.prolog-commons.org/).
 
 JIProlog builds are regularly tested with the latest version available of the Prolog conformance suite distributed with [Logtalk](http://logtalk.org/). The contents of this section are expected to reflect the latest build of JIProlog. We plan on fixing most existing compliance issues in future builds.
 
