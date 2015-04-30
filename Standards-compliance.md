@@ -33,4 +33,4 @@ The `open/4` built-in predicate `reposition/1` is only supported with the value 
 
 The `write_term/3` built-in predicate standard options are currently not supported. Use as alternative the `write/1-2`, `writeq/1-2`, and `write_canonical/1` built-in predicates.
 
-The `read_term/3` built-in predicate standard options are currently not supported with the exception of the `variables/1` option.
+The `read_term/3` built-in predicate `variable_names/1` standard option is not currently supported.
