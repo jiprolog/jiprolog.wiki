@@ -14,6 +14,7 @@ The source code is available on GitHub:
 ## Prolog resources and tutorials
 
 * [comp.lang.prolog FAQ](http://www.logic.at/prolog/faq/)
+* [Prolog books](https://free-programming-books.zeef.com/victor.felder#block_35157_prolog)
 
 
 ## JIProlog Development
