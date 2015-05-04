@@ -22,7 +22,7 @@ The `get_code/1-2` built-in predicates may return the code zero. The ISO standar
 
 ##  Non-supported built-in predicates
 
-* `set_stream_position/2`
+* `set_stream_position/2` (error checking only as stream repositioning is currently not supported)
 * `char_conversion/2`
 * `current_char_conversion/2`
 
