@@ -11,6 +11,8 @@ JIProlog builds are regularly tested with the latest version available of the Pr
 
 ##  Deviations from the standard
 
+The `call/1` control construct is not yet fully compliant regarding cuts and detection of non-callble terms in sub-goals of its argument.
+
 JIProlog currently allows setting of user-defined stream properties using the `open/4` built-in predicate. This may change in future releases.
 
 The `get_code/1-2` built-in predicates may return the code zero. The ISO standard considers this a character representation error but several Prolog implementations behave as JIProlog.
