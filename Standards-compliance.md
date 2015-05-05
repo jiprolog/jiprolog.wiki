@@ -7,7 +7,7 @@ JIProlog offers a high degree of compliance with official and de facto Prolog st
 
 JIProlog builds are regularly tested with the latest version available of the Prolog conformance suite distributed with [Logtalk](http://logtalk.org/). The contents of this section are expected to reflect the latest build of JIProlog. We plan on fixing most existing compliance issues in future builds.
 
-**Updated for version 4.0.14.3.**
+**Updated for version 4.0.14.5.**
 
 ##  Deviations from the standard
 
@@ -16,6 +16,8 @@ The `call/1` control construct is not yet fully compliant regarding cuts and det
 JIProlog currently allows setting of user-defined stream properties using the `open/4` built-in predicate. This may change in future releases.
 
 The `get_code/1-2` built-in predicates may return the code zero. The ISO standard considers this a character representation error but several Prolog implementations behave as JIProlog.
+
+Error conditions for the `sort/2` and `keysort/2` ISO standard predicates are not currently checked.
 
 ##  Non-supported directives
 
