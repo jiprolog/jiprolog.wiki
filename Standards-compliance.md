@@ -7,15 +7,15 @@ JIProlog offers a high degree of compliance with official and de facto Prolog st
 
 JIProlog builds are regularly tested with the latest version available of the Prolog conformance suite distributed with [Logtalk](http://logtalk.org/). The contents of this section are expected to reflect the latest build of JIProlog. We plan on fixing most existing compliance issues in future builds.
 
-**Updated for version 4.0.15.1.**
+**Updated for version 4.0.16.1.**
 
 ##  Deviations from the standard
 
-JIProlog currently allows setting of user-defined stream properties using the `open/4` built-in predicate. This may change in future releases.
+JIProlog currently allows setting of user-defined stream properties using a `set_stream_property/2` built-in predicate. As a consequence, the standard `stream_property/2` predicate will fail instead of throwing a domain error when called with its second argument instantiated to a unknown property.
 
 The `get_code/1-2` built-in predicates may return the code zero. The ISO standard considers this a character representation error but several Prolog implementations behave as JIProlog.
 
-Error conditions for the `sort/2` and `keysort/2` ISO standard predicates are not currently checked.
+In general, no type-checking is applied to **output** arguments (e.g. in the `sort/2` and `keysort/2` ISO standard predicates).
 
 ##  Non-supported directives
 
@@ -25,7 +25,7 @@ Error conditions for the `sort/2` and `keysort/2` ISO standard predicates are no
 ##  Non-supported built-in predicates
 
 * `set_stream_position/2` (error checking only as stream repositioning is currently not supported)
-* `char_conversion/2`
+* `char_conversion/2` (JIProlog supports US-ASCII and UTF-8)
 * `current_char_conversion/2`
 
 
