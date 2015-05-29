@@ -7,7 +7,7 @@ JIProlog offers a high degree of compliance with official and de facto Prolog st
 
 JIProlog builds are regularly tested with the latest version available of the Prolog conformance suite distributed with [Logtalk](http://logtalk.org/). The contents of this section are expected to reflect the latest build of JIProlog. We plan on fixing most existing compliance issues in future builds.
 
-**Updated for version 4.0.17.1.**
+**Updated for version 4.0.18.1.**
 
 ##  Deviations from the standard
 
@@ -20,7 +20,6 @@ In general, no type-checking is applied to **output** arguments (e.g. in the `so
 ##  Non-supported directives
 
 * `char_conversion/2`
-* `discontiguous/1`
 
 ##  Non-supported built-in predicates
 
