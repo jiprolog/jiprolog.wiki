@@ -26,8 +26,7 @@ the Software and to use it without any fee under AGPL v3.0 license.
  
 c. Professional License
 The Author grants you a non-exclusive license to download the Software and
-to use it for professional and lawful end use with a license fee as described 
-in the file: http://www.jiprolog.com/buy.aspx
+to use it for professional and lawful end use with a license fee. Contact us at sales@jiprolog.com to ask for an offer.
 Granting a "professional" license means granting the right to use the Software 
 only to develop personal or commercial applications and the right to distribute 
 without any additional fee) an unlimited number of copies of the runtime JIProlog.jar 
