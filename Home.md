@@ -21,11 +21,8 @@ JIProlog is open source and it is release under [AGPLv 3.0](https://www.gnu.org/
 The source code is available on GitHub: 
 [https://github.com/jiprolog/](https://github.com/jiprolog/)
 
-The JIProlog Technical Forum:
-[JIProlog Forum](http://www.jiprolog.com/forum.aspx)
+See also the [JIProlog Forum](http://www.jiprolog.com/forum.aspx)
 
-[About JIProlog](http://www.jiprolog.com#about)
-[Contacts](http://www.jiprolog.com#contacts)
 
 ## Prolog resources and tutorials
 
