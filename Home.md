@@ -16,11 +16,16 @@ By design, JIProlog is compliant with Web 3.0 and the mobile world.
 The home of JIProlog is:
 [http://www.jiprolog.com](http://www.jiprolog.com)
 
-JIProlog is open source and it is release under [AGPLv 3.0](https://www.gnu.org/licenses/agpl-3.0.html) or under [commercial license](http://www.jiprolog.com/license.aspx).
+JIProlog is open source and it is release under [AGPLv 3.0](https://www.gnu.org/licenses/agpl-3.0.html) or under [commercial license](License).
 
 The source code is available on GitHub: 
 [https://github.com/jiprolog/](https://github.com/jiprolog/)
 
+The JIProlog Technical Forum:
+[JIProlog Forum](http://www.jiprolog.com/forum.aspx)
+
+[About JIProlog](http://www.jiprolog.com#about)
+[Contacts](http://www.jiprolog.com#contacts)
 
 ## Prolog resources and tutorials
 
