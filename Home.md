@@ -23,7 +23,7 @@ The source code is available on GitHub:
 * [JIProlog Console](JIProlog-Console)
 * [JIProlog SDK](JIProlog-SDK)
 
-===References===
+## References
 
 * 3APL- An Abstract Agent Programming Language: a programming language for implementing cognitive agents. -
 [http://www.cs.uu.nl/3apl]{br}
