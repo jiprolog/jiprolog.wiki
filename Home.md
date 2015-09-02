@@ -40,7 +40,7 @@ The source code is available on GitHub:
 * Adding Functional Programming into the Holo Language -
 [www.informatik.uni-kiel.de/~wflp2001/proceedings/papers/paper25.ps.gz]{br}
  
-*JIProlog: un interprete Prolog in java -
+* JIProlog: un interprete Prolog in java -
 [http://online.infomedia.it/riviste/dev/94/sommario.htm]{br}
  
 * Logic Programming -
