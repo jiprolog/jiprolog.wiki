@@ -22,3 +22,29 @@ The source code is available on GitHub:
 * [JIProlog IDE](JIProlog-IDE)
 * [JIProlog Console](JIProlog-Console)
 * [JIProlog SDK](JIProlog-SDK)
+
+===References===
+
+* 3APL- An Abstract Agent Programming Language: a programming language for implementing cognitive agents. -
+[http://www.cs.uu.nl/3apl]{br}
+ 
+* Caffeine: a system for the dynamic analysis of Java programs. Caffeine is made of a Prolog engine that analyzes the execution of a Java program on a remote virtual machine. -
+[http://www.yanngael.gueheneuc.net/Work/Research/Caffeine/Introduction/]{br}
+ 
+* No Java Without Caffeine: a tool for Dynamic Analysis of Java Programs -
+[http://www.emn.fr/jussien/publications/gueheneuc-RR0207.pdf]{br}
+ 
+* Du langage à l'image. Génération automatique de rèbus -
+[http://users.info.unicaen.fr/~slegloan/rebus/rapport_rebus.pdf]{br}
+ 
+* Adding Functional Programming into the Holo Language -
+[www.informatik.uni-kiel.de/~wflp2001/proceedings/papers/paper25.ps.gz]{br}
+ 
+*JIProlog: un interprete Prolog in java -
+[http://online.infomedia.it/riviste/dev/94/sommario.htm]{br}
+ 
+* Logic Programming -
+[http://www.arch.usyd.edu.au/~g_smith/logicProg/talk.pdf]{br}
+ 
+* Towards Effective Parallel Logic Programming -
+[ftp2.cnpq.br/pub/protem/workshop2001/nsf/artigos/vitor_santos_costa_clopn.ps]{br}
