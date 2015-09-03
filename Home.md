@@ -8,7 +8,7 @@ JIProlog enhances the Java platform by adding the power of Prolog language and e
 
 JIProlog integrates Prolog and Java languages in a very fashinating way. It allows calling Prolog predicates from Java without dealing with native code (JNI) and allows invoking Java methods from Prolog as they were predicates.
 
-JIProlog supplies a complete API to link Prolog and Java languages from both sides. Such API is composed of three parts: 
+JIProlog supplies a complete API to link Prolog and Java languages from both sides. Such API is composed by three parts: 
 * Java calls Prolog; 
 * Prolog calls Java; 
 * Prolog links JDBC databases.
