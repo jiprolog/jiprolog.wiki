@@ -1,1 +1,5 @@
-JIProlog is supplied with an Integrated Development Environment based on [Jext editor](http://www.jext.org) Such an IDE supplies many interesting features to edit, compile, manage files and projects in different formats and languages (such as Java, Perl, C/C++, or HTML). It gives also a syntax colorization for Prolog language.
+JIProlog IDE is under development.
+It will be based on Eclipse IDE and it will supply many interesting features to edit, compile, manage files and projects in different formats and languages (such as Java, Perl, C/C++ or HTML). 
+It will give also a syntax colorization for Prolog language.
+
+Come back soon!
