@@ -28,25 +28,29 @@ the Software and to use it without any fee under AGPL v3.0 license.
 **b. Personal License**
 
 The Author grants you a non-exclusive license to download the Software and to use it for personal and lawful end use under a license fee. Contact us at sales@jiprolog.com to ask for an offer.
+
 Granting a Personal License means granting the right to use/embed the JIProlog Console and Runtime to develop applications for personal use and the right to use the JIProlog Runtime on only one computer (the user’s computer).
 
 **c. Academic License**
 
 The Author grants you a non-exclusive license to download the Software and to use it for Academic and lawful end use ander an academic license fee. Contact us at sales@jiprolog.com to ask for an offer.
+
 Granting an Academic License means granting the right to use/embed the JIProlog Console and Runtime inside the academy to develop applications for academic purpose and the right to use the JIProlog Runtime onto the academy’s computers and onto the student’s home computers.
 Licensee is obliged to submit and license to Q-Equipe/JIProlog any eventual modifications or improvements of the licensed software free of charge.
 
 **d. Site License**
 
 The Author grants you a non-exclusive license to download the Software and to use it for commercial and lawful end use under a site license fee. Contact us at sales@jiprolog.com to ask for an offer.
-Site License means granting the right to use/embed the JIProlog Console and Runtime to develop commercial applications and the right to distribute the JIProlog Console and Runtime without any additional royalty within a Site / Installation / Configuration Operations / Customer.
+
+Granting a Site License means granting the right to use/embed the JIProlog Console and Runtime to develop commercial applications and the right to distribute the JIProlog Console and Runtime without any additional royalty within a Site / Installation / Configuration Operations / Customer.
 By the Site License the JIProlog Console and Runtime can be installed, used and redistributed by the Licensee strictly to the customer’s operational structure identified as the “Site” without further royalties and without any limitation on the number of users / workstations / product installations.
 The Site License is usually used in cases where the software that embeds the JIProlog Console and Runtime has been made for a specific customer or for a specific operational structure
 
 **e. Full License**
 
 The Author grants you a non-exclusive license to download the Software and to use it for commercial and lawful end use under a full license fee. Contact us at sales@jiprolog.com to ask for an offer.
-Full License means the license to use/embed the JIProlog Console and Runtime "cross-site", i.e. within multiple Sites.
+
+Granting a Full License means the license to use/embed the JIProlog Console and Runtime "cross-site", i.e. within multiple Sites.
 By the Full License, the JIProlog Console and Runtime can be installed, embedded, used and redistributed by the Licensee on several sites without any additional royalties and without any limitation on the number of users / workstations / product installations / sites.
 The Full License is usually preferred in cases where the software that embeds the JIProlog Runtime is sold/installed to more customers (ex. a mobile app) and / or installed on various operating structures.
   
