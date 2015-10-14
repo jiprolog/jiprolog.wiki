@@ -104,11 +104,11 @@ contained herein.
  
 c. Personal Licensees cannot distribute the JIProlog Runtime in any case.
 
-d. Academic Licensees can distribute the the JIProlog Runtime inside the academy: onto the academy’s computers and onto the student’s home computers.
+d. Academic Licensees can distribute the JIProlog Runtime inside the academy: onto the academy’s computers and onto the student’s home computers.
 
-e. Site Licensees can distribute the the JIProlog Runtime strictly to the customer’s operational structure identified as the “Site”.
+e. Site Licensees can distribute the JIProlog Runtime strictly to the customer’s operational structure identified as the “Site”.
 
-f. Full Licensees can distribute the the JIProlog Runtime without any limitations.
+f. Full Licensees can distribute the JIProlog Runtime without any limitations.
 
  
 ## 5. Termination
