@@ -54,9 +54,9 @@ Granting a Full License means the license to use/embed the JIProlog Console and 
 By the Full License, the JIProlog Console and Runtime can be installed, embedded, used and redistributed by the Licensee on several sites without any additional royalties and without any limitation on the number of users / workstations / product installations / sites.
 The Full License is usually preferred in cases where the software that embeds the JIProlog Runtime is sold/installed to more customers (ex. a mobile app) and / or installed on various operating structures.
   
-f. Licenses for different use of the software are negated. 
+**f. Licenses for different use of the software are negated.** 
  
-g. Implied licenses are negated.
+**g. Implied licenses are negated.**
  
  
 ## 2. Ownership and Copyright
