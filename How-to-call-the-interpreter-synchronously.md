@@ -22,7 +22,7 @@ JIPQuery jipQuery = jip.openSynchronousQuery(query);
 JIPTerm solution;
         
 // Loop while there is another solution
-while (!jipQuery.hasMoreChoicePoints())
+while (jipQuery.hasMoreChoicePoints())
 {
     solution = jipQuery.nextSolution();
     System.out.println(solution);
