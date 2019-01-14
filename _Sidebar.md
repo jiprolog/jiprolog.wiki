@@ -7,3 +7,5 @@
 * [Calling Prolog from Java](Java-calls-Prolog)
 
 * [Prolog and RDBMS](Prolog-to-RDBMS)
+
+* [Commercial License](commercial-license)
