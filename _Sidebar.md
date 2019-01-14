@@ -8,4 +8,4 @@
 
 * [Prolog and RDBMS](Prolog-to-RDBMS)
 
-* [Commercial License](commercial-license)
+* [Commercial License](license)
